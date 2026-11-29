@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T03:02:06.057Z",
+  "generatedAt": "2026-11-29T10:17:42.588Z",
   "sourceCount": 258,
-  "itemCount": 58205,
+  "itemCount": 58305,
   "sources": {
     "adweek.com": {
       "host": "adweek.com",
@@ -1624,7 +1624,7 @@
       "sourceBookmarkUrl": "http://photography.marekokon.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:11.131Z",
+      "checkedAt": "2026-11-29T10:17:04.538Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1641,13 +1641,12 @@
       "sourceBookmarkUrl": "http://www.romain-laurent.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:22.582Z",
-      "status": "indexed",
-      "discovered": 28,
-      "added": 28,
+      "checkedAt": "2026-11-29T10:17:07.028Z",
+      "status": "empty",
+      "discovered": 0,
+      "added": 0,
       "sitemapCount": 3,
       "errors": [
-        "home: This operation was aborted",
         "sitemap http://www.romain-laurent.com/sitemap_index.xml: HTTP 404"
       ]
     },
@@ -1656,13 +1655,14 @@
       "sourceBookmarkUrl": "http://www.schmidtfoto.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:28.824Z",
+      "checkedAt": "2026-11-29T10:17:09.121Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
-      "sitemapCount": 8,
+      "sitemapCount": 2,
       "errors": [
-        "sitemap http://www.schmidtfoto.com/sitemap_index.xml: HTTP 404"
+        "sitemap http://www.schmidtfoto.com/sitemap.xml: HTTP 415",
+        "sitemap http://www.schmidtfoto.com/sitemap_index.xml: HTTP 415"
       ]
     },
     "silvanderwoerd.com": {
@@ -1670,13 +1670,13 @@
       "sourceBookmarkUrl": "https://www.silvanderwoerd.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:31.159Z",
+      "checkedAt": "2026-11-29T10:17:10.268Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
       "sitemapCount": 5,
       "errors": [
-        "sitemap https://www.silvanderwoerd.com/sitemap_index.xml: HTTP 400"
+        "sitemap https://www.silvanderwoerd.com/sitemap_index.xml: HTTP 404"
       ]
     },
     "spirospolitis.com": {
@@ -1684,13 +1684,14 @@
       "sourceBookmarkUrl": "http://spirospolitis.com/spirosfashion.html",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:38.331Z",
+      "checkedAt": "2026-11-29T10:17:12.524Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
-      "sitemapCount": 9,
+      "sitemapCount": 2,
       "errors": [
-        "sitemap http://spirospolitis.com/sitemap.xml: HTTP 404"
+        "sitemap http://spirospolitis.com/sitemap.xml: HTTP 415",
+        "sitemap http://spirospolitis.com/sitemap_index.xml: HTTP 415"
       ]
     },
     "strba.ch": {
@@ -1698,7 +1699,7 @@
       "sourceBookmarkUrl": "https://strba.ch/?Photos",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:44.122Z",
+      "checkedAt": "2026-11-29T10:17:19.225Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1710,11 +1711,11 @@
       "sourceBookmarkUrl": "http://www.theselby.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:34:48.837Z",
+      "checkedAt": "2026-11-29T10:17:36.066Z",
       "status": "indexed",
       "discovered": 100,
       "added": 100,
-      "sitemapCount": 0,
+      "sitemapCount": 4,
       "errors": []
     },
     "tylerstableford.com": {
@@ -1722,13 +1723,14 @@
       "sourceBookmarkUrl": "http://www.tylerstableford.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-16T09:35:05.847Z",
-      "status": "indexed",
-      "discovered": 85,
-      "added": 85,
-      "sitemapCount": 10,
+      "checkedAt": "2026-11-29T10:17:37.565Z",
+      "status": "empty",
+      "discovered": 0,
+      "added": 0,
+      "sitemapCount": 2,
       "errors": [
-        "sitemap http://www.tylerstableford.com/sitemap_index.xml: HTTP 404"
+        "sitemap http://www.tylerstableford.com/sitemap.xml: HTTP 415",
+        "sitemap http://www.tylerstableford.com/sitemap_index.xml: HTTP 415"
       ]
     },
     "ward.work": {
@@ -1736,7 +1738,7 @@
       "sourceBookmarkUrl": "https://www.ward.work/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T04:27:15.149Z",
+      "checkedAt": "2026-11-29T10:17:39.047Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1751,10 +1753,10 @@
       "sourceBookmarkUrl": "http://www.warwicksaint.com/",
       "sourceFolder": "작가",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T04:27:17.738Z",
-      "status": "indexed",
-      "discovered": 1,
-      "added": 1,
+      "checkedAt": "2026-11-29T10:17:41.708Z",
+      "status": "empty",
+      "discovered": 0,
+      "added": 0,
       "sitemapCount": 3,
       "errors": [
         "sitemap http://www.warwicksaint.com/sitemap_index.xml: HTTP 404"
@@ -32422,6 +32424,46 @@
         "evidence": "본격 K-장녀 막장 (불효) 버라이어티 쇼",
         "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. “본격 K”에서 비평의 판단 근거 하나를 뽑아두세요.",
         "creativeUse": "‘[리뷰 URL 취합] 헬프 HELP’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f868711a3b448d87628b",
+      "title": "Sarah Simms at Howdy Honey in Carmel Valley, California",
+      "url": "https://theselby.com/gallery/sarah-simms-at-howdy-honey-in-carmel-valley-california",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "Sarah Simms at Howdy Honey in Carmel Valley, California",
+      "image": "",
+      "publishedAt": "2026-11-23T22:35:41.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "Sarah Simms at Howdy Honey in Carmel Valley, California",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘Sarah Simms at Howdy Honey in Carmel Valley, California’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -1367317,6 +1367359,46 @@
       }
     },
     {
+      "id": "history-294913bd77c42b600ba2",
+      "title": "cole rood haan nyc",
+      "url": "https://theselby.com/cole-rood-haan-nyc",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2022-08-19T16:50:29.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘cole rood haan nyc’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-0e30f2f7b266a3906553",
       "title": "simon urwin lonely planet magazine",
       "url": "https://wonderfulmachine.com/article/simon-urwin-lonely-planet-magazine",
@@ -1526643,6 +1526725,46 @@
       }
     },
     {
+      "id": "history-8fc98d7421be9179b52c",
+      "title": "privacy policy",
+      "url": "https://theselby.com/privacy-policy",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2020-01-24T03:28:53.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘privacy policy’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-a184f64a6e0a1efb817f",
       "title": "clients",
       "url": "https://tylerstableford.com/clients",
@@ -1588310,6 +1588432,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘instagram images’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4a6c520b10ca34847567",
+      "title": "films",
+      "url": "https://theselby.com/films",
+      "host": "theselby.com",
+      "kind": "video",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2019-05-12T06:47:05.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘films’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -1702603,6 +1702765,46 @@
       }
     },
     {
+      "id": "history-41b0c198175d304485d7",
+      "title": "home",
+      "url": "https://theselby.com/home",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-10T04:10:39.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘home’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-f37dfa5575e9b85cce87",
       "title": "388",
       "url": "https://adclip.tistory.com/388",
@@ -1702720,6 +1702922,210 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘mcm x konig souvenir’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c04b10e38dd8c84c4fae",
+      "title": "nike 6 0",
+      "url": "https://theselby.com/nike-6-0",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-08T21:29:25.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘nike 6 0’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6bb1f31782c1b8d390c8",
+      "title": "cole haan spring summer 2010 ad campaign",
+      "url": "https://theselby.com/cole-haan-spring-summer-2010-ad-campaign",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-08T21:27:22.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "brand-strategy",
+          "art-material"
+        ],
+        "topicLabels": [
+          "브랜드와 전략",
+          "예술과 물성"
+        ],
+        "method": "case-study",
+        "analysisFocus": "case-study",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 브랜드와 전략의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘cole haan spring summer 2010 ad campaign’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-632a75d031f79625f02d",
+      "title": "habitat fall 2009",
+      "url": "https://theselby.com/habitat-fall-2009",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-08T21:25:52.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘habitat fall 2009’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c12a7b8dcca5a0a5d08f",
+      "title": "the selby for jack purcell spring summer 2010 ad campaign",
+      "url": "https://theselby.com/the-selby-for-jack-purcell-spring-summer-2010-ad-campaign",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-08T21:24:53.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "brand-strategy",
+          "art-material"
+        ],
+        "topicLabels": [
+          "브랜드와 전략",
+          "예술과 물성"
+        ],
+        "method": "case-study",
+        "analysisFocus": "case-study",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 브랜드와 전략의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘the selby for jack purcell spring summer 2010 ad campaign’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-bbe886af59d94b9c3fd3",
+      "title": "cole haan fall 2010",
+      "url": "https://theselby.com/cole-haan-fall-2010",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2018-01-08T21:24:22.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/post-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘cole haan fall 2010’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -1841829,6 +1842235,46 @@
       }
     },
     {
+      "id": "history-ef4a4394bdfbd2237b3d",
+      "title": "projects",
+      "url": "https://theselby.com/projects",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2014-02-10T22:32:17.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘projects’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-4beb8089c77fc04789bf",
       "title": "conor finnegan candice gordon sound horns",
       "url": "https://stashmedia.tv/conor-finnegan-candice-gordon-sound-horns",
@@ -1903719,6 +1904165,46 @@
       }
     },
     {
+      "id": "history-7a1ce47aac712d25d903",
+      "title": "about 2",
+      "url": "https://theselby.com/about-2",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2012-08-20T22:03:55.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘about 2’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-d107efaed3af54457f4c",
       "title": "catalog templates",
       "url": "https://pixeden.com/catalog-templates",
@@ -1903839,6 +1904325,46 @@
       }
     },
     {
+      "id": "history-8306aa036ba2f2189f05",
+      "title": "collaborations",
+      "url": "https://theselby.com/collaborations",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2012-08-01T08:54:44.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘collaborations’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-46e26ec8ad0ded4321f2",
       "title": "review surrealism in the studio",
       "url": "https://autre.love/editorialmain/2012/07/30/review-surrealism-in-the-studio",
@@ -1903916,6 +1904442,48 @@
         "evidence": "Louis Vuitton X The Selby Part One",
         "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
         "creativeUse": "‘Louis Vuitton X The Selby Part One’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4709232897a587457e42",
+      "title": "gallery redirection page",
+      "url": "https://theselby.com/gallery-redirection-page",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2012-07-19T10:19:04.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://theselby.com/page-sitemap.xml",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 예술과 물성의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘gallery redirection page’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -1910624,6 +1911192,3548 @@
         "evidence": "josh conner and lyz olko - designers of obesity and speed",
         "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
         "creativeUse": "‘josh conner and lyz olko’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-9eee3aae8550de284c03",
+      "title": "michael dupouy",
+      "url": "https://theselby.com/gallery/michael-dupouy",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "michael dupouy - connector",
+      "image": "",
+      "publishedAt": "2012-07-09T03:07:42.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "michael dupouy - connector",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘michael dupouy’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-bf112e1bf7e8f9a3ad8b",
+      "title": "sarah at colette",
+      "url": "https://theselby.com/gallery/sarah-at-colette",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "sarah - miss colette",
+      "image": "",
+      "publishedAt": "2012-07-09T03:03:07.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "sarah - miss colette",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘sarah at colette’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d81b4fb41f069640e312",
+      "title": "seth gordon &#038; bootsy holler",
+      "url": "https://theselby.com/gallery/seth-gordon-bootsy-holler",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "seth gordon - director and bootsy holler - photographer",
+      "image": "",
+      "publishedAt": "2012-07-09T02:53:53.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "moving-image"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "영상 언어"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "seth gordon - director and bootsy holler - photographer",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘seth gordon & bootsy holler’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-e7af8fd2c7ceacea47f3",
+      "title": "frédéric beigbeder",
+      "url": "https://theselby.com/gallery/frederic-beigbeder",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "frédéric beigbeder - author",
+      "image": "",
+      "publishedAt": "2012-07-09T02:50:18.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "frédéric beigbeder - author",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘frédéric beigbeder’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f33d032b2a5a0e200a74",
+      "title": "audrey mascina &#038; jérôme sans",
+      "url": "https://theselby.com/gallery/audrey-mascina-jerome-sans",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "audrey mascina - singer for liquid architecture ; and jérôme sans - art and cultural curator, museum director",
+      "image": "",
+      "publishedAt": "2012-07-09T02:45:48.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "space-exhibition",
+          "art-material"
+        ],
+        "topicLabels": [
+          "공간과 전시",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "audrey mascina - singer for liquid architecture ; and jérôme sans - art and cultural curator, museum director",
+        "insight": "남길 이유는 공간과 전시의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘audrey mascina & jérôme sans’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-8b2baf69040b613d315b",
+      "title": "monsieur farman",
+      "url": "https://theselby.com/gallery/monsieur-farman",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "monsieur farman - aviation enthusiast and collector",
+      "image": "",
+      "publishedAt": "2012-07-09T02:36:42.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "monsieur farman - aviation enthusiast and collector",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘monsieur farman’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-1fd4dc64b65571542c37",
+      "title": "thomas lélu",
+      "url": "https://theselby.com/gallery/thomas-lelu",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "thomas lélu - artist",
+      "image": "",
+      "publishedAt": "2012-07-09T02:33:33.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "thomas lélu - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘thomas lélu’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0429ba21d94b98e0b314",
+      "title": "sofía achával &#038; thibault de montaigu",
+      "url": "https://theselby.com/gallery/sofia-achaval-thibault-de-montaigu",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "sofía achával - stylist; and thibault de montaigu - author",
+      "image": "",
+      "publishedAt": "2012-07-09T02:30:51.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "sofía achával - stylist; and thibault de montaigu - author",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘sofía achával & thibault de montaigu’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d8c5ed48147ce02d3d64",
+      "title": "jacques grange",
+      "url": "https://theselby.com/gallery/jacques-grange",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jacques grange - interior architect",
+      "image": "",
+      "publishedAt": "2012-07-09T02:28:47.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "space-exhibition",
+          "art-material"
+        ],
+        "topicLabels": [
+          "공간과 전시",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jacques grange - interior architect",
+        "insight": "남길 이유는 공간과 전시의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jacques grange’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-9458f817a041c4c8c67c",
+      "title": "melia marden &#038; frank sisti jr. aka kid america",
+      "url": "https://theselby.com/gallery/melia-marden-frank-sisti-jr-aka-kid-america",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "melia marden - chef; and frank sisti jr. aka kid america - filmmaker",
+      "image": "",
+      "publishedAt": "2012-07-09T02:24:25.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "melia marden - chef; and frank sisti jr.",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘melia marden & frank sisti jr. aka kid america’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c7f802364b4ff77bd5e1",
+      "title": "thomas dozol &#038; michael stipe",
+      "url": "https://theselby.com/gallery/thomas-dozol-michael-stipe",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "thomas dozol - photographer; and michael stipe - artist and musician",
+      "image": "",
+      "publishedAt": "2012-07-09T02:09:03.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "thomas dozol - photographer; and michael stipe - artist and musician",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘thomas dozol & michael stipe’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-204996bacb8f7a4db3be",
+      "title": "michelle and tracy mccormick",
+      "url": "https://theselby.com/gallery/michelle-and-tracy-mccormick",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "michelle mccormick - design director abercrombie & fitch concept team; and tracy mccormick - designer",
+      "image": "",
+      "publishedAt": "2012-07-09T02:02:06.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "design-system"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "디자인 언어"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "michelle mccormick - design director abercrombie & fitch concept team; and tracy mccormick - designer",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘michelle and tracy mccormick’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c12cd02afab70ae69f97",
+      "title": "nadège winter",
+      "url": "https://theselby.com/gallery/nadege-winter",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "nadège winter - producer, creative director, communication consultant, writer, dj, entertainer",
+      "image": "",
+      "publishedAt": "2012-07-09T01:04:57.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "nadège winter - producer, creative director, communication consultant, writer, dj, entertainer",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘nadège winter’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-136f2fa9230ba8a52d4d",
+      "title": "peaches geldof, bunny &#038; lily",
+      "url": "https://theselby.com/gallery/peaches-geldof-bunny-lily",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "peaches geldof - journalist and broadcaster; bunny - hustler; and lily - intern at teen vogue",
+      "image": "",
+      "publishedAt": "2012-07-09T01:00:24.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "peaches geldof - journalist and broadcaster; bunny - hustler; and lily - intern at teen vogue",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘peaches geldof, bunny & lily’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-8a0b3d06eadcc332e3a0",
+      "title": "dustin yellin",
+      "url": "https://theselby.com/gallery/dustin-yellin",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "dustin yellin - artist",
+      "image": "",
+      "publishedAt": "2012-07-09T00:58:42.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "dustin yellin - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘dustin yellin’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5f469a652757200fa8fa",
+      "title": "daniela kamiliotis",
+      "url": "https://theselby.com/gallery/daniela-kamiliotis",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "daniela kamiliotis - set and costume designer, fine artist, and vice president of womens collection ralph lauren",
+      "image": "",
+      "publishedAt": "2012-07-09T00:56:27.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "fashion-culture"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "패션과 스타일"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "daniela kamiliotis - set and costume designer, fine artist, and vice president of womens collection ralph lauren",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘daniela kamiliotis’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c551b2473d61533fa5c9",
+      "title": "andrew neuhues",
+      "url": "https://theselby.com/gallery/andrew-neuhues",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "andrew neuhues - graphics",
+      "image": "",
+      "publishedAt": "2012-07-09T00:46:17.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "andrew neuhues - graphics",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘andrew neuhues’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-8cfe9be930b8997e98dd",
+      "title": "fergadelic &#038; caroline smithson",
+      "url": "https://theselby.com/gallery/fergadelic-caroline-smithson",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "fergus aka fergadelic - artist; and caroline smithson - designer and 1/2 of craftwork",
+      "image": "",
+      "publishedAt": "2012-07-09T00:29:01.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "fergus aka fergadelic - artist; and caroline smithson - designer and 1/2 of craftwork",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘fergadelic & caroline smithson’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-cb1bf72c3fef95fa1348",
+      "title": "guy blakeslee &#038; maximilla lukacs",
+      "url": "https://theselby.com/gallery/guy-blakeslee-maximilla-lukacs",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "guy blakeslee - musician and singer for the entrance band and maximilla lukacs - filmmaker",
+      "image": "",
+      "publishedAt": "2012-07-09T00:25:24.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "guy blakeslee - musician and singer for the entrance band and maximilla lukacs - filmmaker",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘guy blakeslee & maximilla lukacs’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c712427130b724ea3bc3",
+      "title": "alessandra torresani",
+      "url": "https://theselby.com/gallery/alessandra-torresani",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "alessandra torresani - actress, dancer and diva",
+      "image": "",
+      "publishedAt": "2012-07-09T00:18:30.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "alessandra torresani - actress, dancer and diva",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘alessandra torresani’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4d6544fb1694f63fafa9",
+      "title": "jonny makeup",
+      "url": "https://theselby.com/gallery/jonny-makeup-2",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jonny makeup - singer, songwriter and spokesmodel",
+      "image": "",
+      "publishedAt": "2012-07-09T00:09:34.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jonny makeup - singer, songwriter and spokesmodel",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jonny makeup’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5e2c7c7ee3fd468d29cf",
+      "title": "bob bruno",
+      "url": "https://theselby.com/gallery/bob-bruno",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "bobb bruno - musician",
+      "image": "",
+      "publishedAt": "2012-07-09T00:08:34.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "bobb bruno - musician",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘bob bruno’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a3cd4313950fe088ef8b",
+      "title": "annakim violette",
+      "url": "https://theselby.com/gallery/annakim-violette",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "annakim violette - artist",
+      "image": "",
+      "publishedAt": "2012-07-09T00:07:47.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "annakim violette - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘annakim violette’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-178698a82e00f4c10a60",
+      "title": "aaron rose",
+      "url": "https://theselby.com/gallery/aaron-rose",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "aaron rose - artist, writer, musician, film director and independent curator",
+      "image": "",
+      "publishedAt": "2012-07-09T00:06:33.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "art-material"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "aaron rose - artist, writer, musician, film director and independent curator",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘aaron rose’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4e5787d87ed0c2613df3",
+      "title": "mike mills",
+      "url": "https://theselby.com/gallery/mike-mills",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mike mills - director and artist",
+      "image": "",
+      "publishedAt": "2012-07-09T00:06:05.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "moving-image"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "영상 언어"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mike mills - director and artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mike mills’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-003026283c50c3d2a074",
+      "title": "blake mycoskie",
+      "url": "https://theselby.com/gallery/blake-mycoskie",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "blake mycoskie - chief shoe giver at TOMS",
+      "image": "",
+      "publishedAt": "2012-07-08T23:09:50.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "blake mycoskie - chief shoe giver at TOMS",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘blake mycoskie’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5a801cd311ed3c484a08",
+      "title": "diva dompe &#038; lola dompe",
+      "url": "https://theselby.com/gallery/diva-dompe-raw-chef-and-musician-and-lola-dompe-student-and-musician",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "diva dompe - raw chef and musician; and lola dompe - student and musician",
+      "image": "",
+      "publishedAt": "2012-07-08T23:09:31.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "diva dompe - raw chef and musician; and lola dompe - student and musician",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘diva dompe & lola dompe’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4149903eb39cdd23016e",
+      "title": "tom strickler, theresa kang, elia infascelli-smith &#038; rich cook",
+      "url": "https://theselby.com/gallery/tom-strickler-theresa-kang-elia-infascelli-smith-rich-cook",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "tom strickler, theresa kang, elia infascelli-smith and rich cook - agents at endeavor",
+      "image": "",
+      "publishedAt": "2012-07-08T23:05:28.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "tom strickler, theresa kang, elia infascelli-smith and rich cook - agents at endeavor",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘tom strickler, theresa kang, elia infascelli’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-79686fe0468d75c360d5",
+      "title": "vanessa giovacchini &#038; marylouise pels",
+      "url": "https://theselby.com/gallery/vanessa-giovacchini-marylouise-pels",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "vanessa giovacchini and marylouise pels - designers and DJs",
+      "image": "",
+      "publishedAt": "2012-07-08T22:59:21.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "vanessa giovacchini and marylouise pels - designers and DJs",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘vanessa giovacchini & marylouise pels’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ecf8d994277981e97209",
+      "title": "philip smiley &#038; abigail smiley smith",
+      "url": "https://theselby.com/gallery/philip-smiley-abigail-smiley-smith",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "philip smiley - artist; and abigail smiley smith - senior fashion designer",
+      "image": "",
+      "publishedAt": "2012-07-08T22:46:01.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "fashion-culture"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "패션과 스타일"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "philip smiley - artist; and abigail smiley smith - senior fashion designer",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘philip smiley & abigail smiley smith’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-64c6c05d5282996fb7fd",
+      "title": "magnus berger",
+      "url": "https://theselby.com/gallery/magnus-berger",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "magnus berger - editor / creative director of \"the last magazine\"",
+      "image": "",
+      "publishedAt": "2012-07-08T22:42:54.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "art-material"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "magnus berger - editor / creative director of \"the last magazine\"",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘magnus berger’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-051f9225408aa0ad05ed",
+      "title": "nicolas malleville &#038; francesca bonato",
+      "url": "https://theselby.com/gallery/nicolas-malleville-francesca-bonato",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "nicolas malleville and francesca bonato, hoteliers and perfumers",
+      "image": "",
+      "publishedAt": "2012-07-06T06:34:09.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "nicolas malleville and francesca bonato, hoteliers and perfumers",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘nicolas malleville & francesca bonato’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-652dfb2bce33673e21f4",
+      "title": "mark morrison",
+      "url": "https://theselby.com/gallery/mark-morrison",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mark morrison- whizz kid",
+      "image": "",
+      "publishedAt": "2012-07-06T06:31:44.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mark morrison- whizz kid",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mark morrison’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-7a31e0f9f0a2360393cd",
+      "title": "celestine &#8211; stylist; and H. &#8211; artist",
+      "url": "https://theselby.com/gallery/235112",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "C.- stylist; and H. - artist",
+      "image": "",
+      "publishedAt": "2012-07-06T06:29:40.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "C.- stylist; and H.",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘celestine – stylist; and H.’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f6100a3d5b23f81a07d7",
+      "title": "ingrid sophie schram the first",
+      "url": "https://theselby.com/gallery/ingrid-sophie-schram-the-first",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "ingrid sophie schram - actress, fashion diddler & published playwright hopeful",
+      "image": "",
+      "publishedAt": "2012-07-06T06:20:54.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "fashion-culture",
+          "art-material"
+        ],
+        "topicLabels": [
+          "패션과 스타일",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "ingrid sophie schram - actress, fashion diddler & published playwright hopeful",
+        "insight": "남길 이유는 패션과 스타일의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘ingrid sophie schram the first’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3b6256272b8043be7ed5",
+      "title": "the selby&#8217;s watercolor portraits",
+      "url": "https://theselby.com/special_project/the-selbys-watercolor-portraits-october-25-08",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "the selby's watercolor portraits",
+      "image": "",
+      "publishedAt": "2012-07-06T06:10:09.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "the selby's watercolor portraits",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘the selby’s watercolor portraits’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3a4a414314b30e88d3bd",
+      "title": "david altmeid",
+      "url": "https://theselby.com/gallery/david-altmeid",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "david altmejd - artist",
+      "image": "",
+      "publishedAt": "2012-07-06T06:06:19.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "david altmejd - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘david altmeid’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0c1c24bac616cc22bbef",
+      "title": "cheryl dunn &#038; michael karbelnikoff",
+      "url": "https://theselby.com/gallery/cheryl-dunn-michael-karbelnikoff",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "cheryl dunn - director and photographer; and michael karbelnikoff - director and producer",
+      "image": "",
+      "publishedAt": "2012-07-06T06:04:13.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "moving-image"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "영상 언어"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "cheryl dunn - director and photographer; and michael karbelnikoff - director and producer",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘cheryl dunn & michael karbelnikoff’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ca69d6e562f77386f078",
+      "title": "deejay wheelie bag",
+      "url": "https://theselby.com/gallery/deejay-wheelie-bag",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "deejay wheelie bag - artist and dj",
+      "image": "",
+      "publishedAt": "2012-07-06T05:55:52.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "deejay wheelie bag - artist and dj",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘deejay wheelie bag’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a0cb53412025f229058a",
+      "title": "mary randolph carter (“carter”)",
+      "url": "https://theselby.com/gallery/mary-randolph-carter-carter-2",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mary randolph carter (“carter”) - senior vp ralph lauren, author and photographer",
+      "image": "",
+      "publishedAt": "2012-07-06T05:54:27.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "art-material"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mary randolph carter (“carter”) - senior vp ralph lauren, author and photographer",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mary randolph carter (“carter”)’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-58269870d3a480cebd49",
+      "title": "jennifer earle &#038; mike gabel",
+      "url": "https://theselby.com/gallery/jennifer-earle-mike-gabel",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jennifer earle and mike gabel - entertainers",
+      "image": "",
+      "publishedAt": "2012-07-06T05:33:39.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jennifer earle and mike gabel - entertainers",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jennifer earle & mike gabel’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-63c0dd1c49d84b6b0e22",
+      "title": "chase cohl",
+      "url": "https://theselby.com/gallery/chase-cohl",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "chase cohl - designer, musician and student",
+      "image": "",
+      "publishedAt": "2012-07-06T05:31:00.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "chase cohl - designer, musician and student",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘chase cohl’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d6a0f2d2f0633099cb49",
+      "title": "scott campbell",
+      "url": "https://theselby.com/gallery/scott-campbell",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "scott campbell - tattoo artist and superstition mechanic",
+      "image": "",
+      "publishedAt": "2012-07-06T05:27:22.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "scott campbell - tattoo artist and superstition mechanic",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘scott campbell’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4503832925216b13b5e8",
+      "title": "the selby&#8217;s watercolor portraits",
+      "url": "https://theselby.com/special_project/the-selbys-watercolor-portraits-september-16-2008",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "the selby's watercolor portraits",
+      "image": "",
+      "publishedAt": "2012-07-06T04:54:40.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "the selby's watercolor portraits",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘the selby’s watercolor portraits’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-80ba97cd14ae314fe702",
+      "title": "christina, lowe and swaim hutson",
+      "url": "https://theselby.com/gallery/christina-lowe-and-swaim-hutson",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "christina, lowe and swaim hutson - designers of obedient sons & daughters",
+      "image": "",
+      "publishedAt": "2012-07-06T04:39:22.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "christina, lowe and swaim hutson - designers of obedient sons & daughters",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘christina, lowe and swaim hutson’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d36b073246c6c85a37fb",
+      "title": "ryder e. robison",
+      "url": "https://theselby.com/gallery/ryder-e-robison",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "ryder e. robison - artist",
+      "image": "",
+      "publishedAt": "2012-07-06T04:38:48.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "robison - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘ryder e. robison’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d1c573ce64f813f42a1d",
+      "title": "joel c. robinson &#038; leslie ross",
+      "url": "https://theselby.com/gallery/joel-c-robinson-leslie-ross",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "joel c. robinson - maker of copies of historical woodwinds; and leslie ross - musician, instrument maker, composer",
+      "image": "",
+      "publishedAt": "2012-07-06T04:36:29.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "robinson - maker of copies of historical woodwinds; and leslie ross - musician, instrument maker, composer",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘joel c. robinson & leslie ross’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4474f60202c9fe315053",
+      "title": "cheri messerli &#038; david rager",
+      "url": "https://theselby.com/gallery/cheri-messerli-david-rager",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "cheri messerli - stylist and illustrator; and david rager - graphic designer and musician",
+      "image": "",
+      "publishedAt": "2012-07-06T04:31:40.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "design-system"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "디자인 언어"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "cheri messerli - stylist and illustrator; and david rager - graphic designer and musician",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘cheri messerli & david rager’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-20069d3f35f0e99c50ca",
+      "title": "jauretsi saizabitoria",
+      "url": "https://theselby.com/gallery/jauretsi-saizabitoria",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jauretsi saizarbitoria - director and dj",
+      "image": "",
+      "publishedAt": "2012-07-06T04:28:05.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "art-material"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jauretsi saizarbitoria - director and dj",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jauretsi saizabitoria’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-66d9138086d7f8cd8c16",
+      "title": "chuck guarino &#038; ryan turner",
+      "url": "https://theselby.com/gallery/chuck-guarino-ryan-turner",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "chuck guarino and ryan turner - fashion designers",
+      "image": "",
+      "publishedAt": "2012-07-06T04:14:09.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "fashion-culture",
+          "art-material"
+        ],
+        "topicLabels": [
+          "패션과 스타일",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "chuck guarino and ryan turner - fashion designers",
+        "insight": "남길 이유는 패션과 스타일의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘chuck guarino & ryan turner’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-125480465c5396f5efc3",
+      "title": "olaf breuning",
+      "url": "https://theselby.com/gallery/olaf-breuning",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "Olaf Breuning - Artist",
+      "image": "",
+      "publishedAt": "2012-07-06T04:10:50.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "Olaf Breuning - Artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘olaf breuning’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a5e5b907db2a7281c0c2",
+      "title": "derrick r. cruz",
+      "url": "https://theselby.com/gallery/derrick-r-cruz",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "derrick r. cruz - designer of black sheep & prodigal sons",
+      "image": "",
+      "publishedAt": "2012-07-06T04:06:10.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "cruz - designer of black sheep & prodigal sons",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘derrick r. cruz’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-7ddf34af9a60c50b4ed5",
+      "title": "kiyoshi &#038; aya kanai",
+      "url": "https://theselby.com/gallery/kiyoshi-aya-kanai",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "kiyoshi kanai - graphic designer; and his daughter aya kanai - fashion editor",
+      "image": "",
+      "publishedAt": "2012-07-06T04:02:21.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "design-system",
+          "fashion-culture"
+        ],
+        "topicLabels": [
+          "디자인 언어",
+          "패션과 스타일"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "kiyoshi kanai - graphic designer; and his daughter aya kanai - fashion editor",
+        "insight": "남길 이유는 디자인 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘kiyoshi & aya kanai’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-cffc8a34d98ef9ac0565",
+      "title": "paola kudacki &#038; james penfold",
+      "url": "https://theselby.com/gallery/paola-kudacki-james-penfold",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "paola kudacki - fashion photographer; and james penfold - librarian",
+      "image": "",
+      "publishedAt": "2012-07-06T03:59:12.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "fashion-culture"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "패션과 스타일"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "paola kudacki - fashion photographer; and james penfold - librarian",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘paola kudacki & james penfold’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5a40b552cbebe98063e3",
+      "title": "judi rosen",
+      "url": "https://theselby.com/gallery/judi-rosen",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "judi rose - fashion designer",
+      "image": "",
+      "publishedAt": "2012-07-06T03:43:28.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "fashion-culture",
+          "art-material"
+        ],
+        "topicLabels": [
+          "패션과 스타일",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "judi rose - fashion designer",
+        "insight": "남길 이유는 패션과 스타일의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘judi rosen’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-cf4028f05a4937cde68c",
+      "title": "fanny bostrom &#038; bill gentle",
+      "url": "https://theselby.com/gallery/fanny-bostrom-bill-gentle",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "fanny bostrom - artist; and bill gentle - photographer",
+      "image": "",
+      "publishedAt": "2012-07-06T03:39:14.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "fanny bostrom - artist; and bill gentle - photographer",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘fanny bostrom & bill gentle’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0aed867d75ac4c3e23d1",
+      "title": "kim hastreiter",
+      "url": "https://theselby.com/gallery/kim-hastreiter",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "kim hastreiter - editor and publisher of paper magazine",
+      "image": "",
+      "publishedAt": "2012-07-06T03:25:28.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "kim hastreiter - editor and publisher of paper magazine",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘kim hastreiter’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-b35a3f3857cef9ebb763",
+      "title": "alexander wang",
+      "url": "https://theselby.com/gallery/alexander-wang",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "alexander wang - fashion designer",
+      "image": "",
+      "publishedAt": "2012-07-06T03:03:56.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "fashion-culture",
+          "art-material"
+        ],
+        "topicLabels": [
+          "패션과 스타일",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "alexander wang - fashion designer",
+        "insight": "남길 이유는 패션과 스타일의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘alexander wang’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-69c10ba6d56a59565590",
+      "title": "cali dewitt &#038; jenna thornhill",
+      "url": "https://theselby.com/gallery/cali-dewitt-jenna-thornhill",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "cali dewitt - teenage teardrops, hope gallery, and artist; and jenna thornhill - mika miko, artist, and fashion plate",
+      "image": "",
+      "publishedAt": "2012-07-06T02:53:39.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "fashion-culture"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "패션과 스타일"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "cali dewitt - teenage teardrops, hope gallery, and artist; and jenna thornhill - mika miko, artist, and fashion plate",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘cali dewitt & jenna thornhill’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6064b8b042fed03e30a7",
+      "title": "brian lichtenberg",
+      "url": "https://theselby.com/gallery/brian-lichtenberg-2",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "brian lichtenberg - fashion designer",
+      "image": "",
+      "publishedAt": "2012-07-06T01:57:21.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "fashion-culture",
+          "art-material"
+        ],
+        "topicLabels": [
+          "패션과 스타일",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "brian lichtenberg - fashion designer",
+        "insight": "남길 이유는 패션과 스타일의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘brian lichtenberg’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-508b906266bc1a17f778",
+      "title": "krysten ritter",
+      "url": "https://theselby.com/gallery/krysten-ritter",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "krysten ritter - actress and musician",
+      "image": "",
+      "publishedAt": "2012-07-06T01:56:40.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "music-sound",
+          "art-material"
+        ],
+        "topicLabels": [
+          "음악과 사운드",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "krysten ritter - actress and musician",
+        "insight": "남길 이유는 음악과 사운드의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘krysten ritter’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-00730eabec9bd4e083e4",
+      "title": "matthew eikelberger",
+      "url": "https://theselby.com/gallery/matthew-eikelberger",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "matthew eikelberger - boutique manager, artist and musician",
+      "image": "",
+      "publishedAt": "2012-07-06T01:46:56.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "music-sound"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "음악과 사운드"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "matthew eikelberger - boutique manager, artist and musician",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘matthew eikelberger’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-bfc3c4141a071d65b080",
+      "title": "jeff johnson",
+      "url": "https://theselby.com/gallery/jeff-johnson",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jeff johnson - coffee and motorcycle guru at choke",
+      "image": "",
+      "publishedAt": "2012-07-06T01:30:56.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jeff johnson - coffee and motorcycle guru at choke",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jeff johnson’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-b3429f97dd9b6259a8d1",
+      "title": "mark the cobrasnake",
+      "url": "https://theselby.com/gallery/mark-the-cobrasnake",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mark the cobrasnake - photographer and designer",
+      "image": "",
+      "publishedAt": "2012-07-06T01:18:24.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "art-material"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mark the cobrasnake - photographer and designer",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mark the cobrasnake’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-9a0734c3d33a6e42698a",
+      "title": "renee",
+      "url": "https://theselby.com/gallery/renee",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "renee - grandma cobrasnake",
+      "image": "",
+      "publishedAt": "2012-07-06T01:17:14.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "renee - grandma cobrasnake",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘renee’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-8dfaf80f584f549bf843",
+      "title": "boppy",
+      "url": "https://theselby.com/gallery/boppy-grandpa-cobrasnake",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "bobby grandpa cobrasnake",
+      "image": "",
+      "publishedAt": "2012-07-06T00:27:21.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "bobby grandpa cobrasnake",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘boppy’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4597bb4f87596b5f1af6",
+      "title": "brett simon",
+      "url": "https://theselby.com/gallery/brett-simon",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "brett simon - director",
+      "image": "",
+      "publishedAt": "2012-07-06T00:16:10.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "art-material"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "brett simon - director",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘brett simon’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d2d839044ec5b42c318a",
+      "title": "grace &#038; kenyan",
+      "url": "https://theselby.com/gallery/grace-kenyan",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "grace - model, photographer and illustrator; and kenyan - prop master",
+      "image": "",
+      "publishedAt": "2012-07-06T00:02:55.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "art-material"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "grace - model, photographer and illustrator; and kenyan - prop master",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘grace & kenyan’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-986282c96ca01d05d627",
+      "title": "erin wasson",
+      "url": "https://theselby.com/gallery/erin-wasson",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "erin wasson - multitasker",
+      "image": "",
+      "publishedAt": "2012-07-05T23:45:11.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "erin wasson - multitasker",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘erin wasson’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a4638b7c3924e10f8f5b",
+      "title": "matt creed",
+      "url": "https://theselby.com/gallery/matt-creed",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "artist and actor",
+      "image": "",
+      "publishedAt": "2012-07-05T23:36:12.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "artist and actor",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘matt creed’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-1623fa492820de9f465e",
+      "title": "adam wallacavage",
+      "url": "https://theselby.com/gallery/adam-wallacavage-2",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "adam wallacavage - artist",
+      "image": "",
+      "publishedAt": "2012-07-05T22:55:36.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "adam wallacavage - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘adam wallacavage’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-48a5a5ba82d9bc71d6c5",
+      "title": "ryan korban",
+      "url": "https://theselby.com/gallery/ryan-korban",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "ryan korban - interior designer and creative director",
+      "image": "",
+      "publishedAt": "2012-07-05T22:54:47.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "space-exhibition"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "공간과 전시"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "ryan korban - interior designer and creative director",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘ryan korban’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f53b8b10f543e8b9caef",
+      "title": "chrissie miller",
+      "url": "https://theselby.com/gallery/chrissie-miller",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "chrissie miller - designer of sophomore",
+      "image": "",
+      "publishedAt": "2012-07-05T22:35:15.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "chrissie miller - designer of sophomore",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘chrissie miller’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-97ede7feb2cebf2cc904",
+      "title": "marvin jarrett",
+      "url": "https://theselby.com/gallery/marvin-jarrett",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "marvin jarrett - editor in chief nylon magazine",
+      "image": "",
+      "publishedAt": "2012-07-05T21:19:42.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "marvin jarrett - editor in chief nylon magazine",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘marvin jarrett’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-8dcf6673f753ec6fb001",
+      "title": "marc and ian hundley",
+      "url": "https://theselby.com/gallery/marc-and-ian-hundley",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "marc and ian hundley - artists",
+      "image": "",
+      "publishedAt": "2012-07-05T04:51:43.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "marc and ian hundley - artists",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘marc and ian hundley’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5de33af64b60771cc58c",
+      "title": "jean adamson &#038; sam buffa",
+      "url": "https://theselby.com/gallery/jean-adamson-sam-buffa",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "jean adamson - restaurant owner and chef; and sam buffa - restaurant owner and co-owner of freemans barbershop",
+      "image": "",
+      "publishedAt": "2012-07-05T04:45:35.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "jean adamson - restaurant owner and chef; and sam buffa - restaurant owner and co-owner of freemans barbershop",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘jean adamson & sam buffa’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-16ada0e602bd347ddd16",
+      "title": "isabelle mcnally",
+      "url": "https://theselby.com/gallery/isabelle-mcnally",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "isabelle mcnally - actress",
+      "image": "",
+      "publishedAt": "2012-07-05T04:38:13.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "isabelle mcnally - actress",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘isabelle mcnally’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a7c07552319233a4dc66",
+      "title": "cindy greene",
+      "url": "https://theselby.com/gallery/cindy-greene",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "cindy greene - designer of clothing label libertine",
+      "image": "",
+      "publishedAt": "2012-07-05T04:31:39.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "cindy greene - designer of clothing label libertine",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘cindy greene’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-57b9b004f2f9fd502647",
+      "title": "tom wolfe &#8211; author",
+      "url": "https://theselby.com/gallery/tom-wolfe",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "tom wolfe - author",
+      "image": "",
+      "publishedAt": "2012-07-05T04:22:53.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "tom wolfe - author",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘tom wolfe’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3b55208cbac4deda0024",
+      "title": "lesley arfin &#8211; author",
+      "url": "https://theselby.com/gallery/lesley-arfin",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "lesley arfin - author",
+      "image": "",
+      "publishedAt": "2012-07-05T04:18:28.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "lesley arfin - author",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘lesley arfin’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c6730e7275c3012fe5b2",
+      "title": "leyla, ben and tiger &#8211; heartschallenger band and ice cream truck owners",
+      "url": "https://theselby.com/gallery/leyla-ben-tiger",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "leyla, ben and tiger - heartschallenger band and ice cream truck owners",
+      "image": "",
+      "publishedAt": "2012-07-05T04:08:29.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "leyla, ben and tiger - heartschallenger band and ice cream truck owners",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘leyla, ben and tiger – heartschallenger band and ice cream truck owners’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-80de0605dd44e8689201",
+      "title": "mitch alfus &#8211; leather king of new york",
+      "url": "https://theselby.com/gallery/mitch-alfus",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mitch alfus - leather king of new york",
+      "image": "",
+      "publishedAt": "2012-07-05T03:54:20.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mitch alfus - leather king of new york",
+        "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mitch alfus’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3953f37d162917fd7209",
+      "title": "georgie greville &#8211; film director",
+      "url": "https://theselby.com/gallery/georgie-greville",
+      "host": "theselby.com",
+      "kind": "video",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "georgie greville - film director",
+      "image": "",
+      "publishedAt": "2012-07-05T03:44:04.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "moving-image",
+          "art-material"
+        ],
+        "topicLabels": [
+          "영상 언어",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "georgie greville - film director",
+        "insight": "남길 이유는 영상 언어의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘georgie greville’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-122fd51ddd99deb9028e",
+      "title": "meryl smith &#8211; artist",
+      "url": "https://theselby.com/gallery/meryl-smith",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "meryl smith - artist",
+      "image": "",
+      "publishedAt": "2012-07-05T03:40:06.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "meryl smith - artist",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘meryl smith’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-616ea509fc7398e3acde",
+      "title": "mariko munro &#8211; 303 gallery; and carlos quirarte &#8211; earnest sewn",
+      "url": "https://theselby.com/gallery/mariko-munro-carlos-quirarte",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "mariko munro - 303 gallery; and carlos quirarte - earnest sewn - gallerist and business owner",
+      "image": "",
+      "publishedAt": "2012-07-04T23:59:05.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "art-material",
+          "photography"
+        ],
+        "topicLabels": [
+          "예술과 물성",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "mariko munro - 303 gallery; and carlos quirarte - earnest sewn - gallerist and business owner",
+        "insight": "남길 이유는 예술과 물성의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘mariko munro – 303 gallery; and carlos quirarte’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-e83ce10ee8a18de9b146",
+      "title": "William Eadon &#8211; clothing and jewelry designer, photographer",
+      "url": "https://theselby.com/gallery/william-eadon",
+      "host": "theselby.com",
+      "kind": "web",
+      "sourceFolder": "작가",
+      "sourceLayer": "history",
+      "sourceCategory": "artist",
+      "region": "personal",
+      "path": "북마크바 / 작가 / 이미지작가 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "http://www.theselby.com/",
+      "description": "William Eadon - clothing and jewelry designer, photographer",
+      "image": "",
+      "publishedAt": "2012-07-04T00:49:43.000Z",
+      "modifiedAt": null,
+      "discoveryMethod": "feed",
+      "discoveryUrl": "http://www.theselby.com/feed/",
+      "indexedAt": "2026-11-29T10:17:36.040Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "photography",
+          "art-material"
+        ],
+        "topicLabels": [
+          "사진과 이미지",
+          "예술과 물성"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "evidence-backed",
+        "evidence": "William Eadon - clothing and jewelry designer, photographer",
+        "insight": "남길 이유는 사진과 이미지의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
+        "creativeUse": "‘William Eadon – clothing and jewelry designer, photographer’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {

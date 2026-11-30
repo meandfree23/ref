@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T03:25:36.508Z",
+  "updatedAt": "2026-11-30T03:31:03.336Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -39,19 +39,19 @@
   },
   "source_quality": {
     "No Film School": {
-      "seen": 498,
-      "kept": 275,
+      "seen": 502,
+      "kept": 277,
       "keepRate": 0.55,
       "avgSharpness": 5.5,
-      "lastSeen": "2026-11-29T03:03:38.184Z",
+      "lastSeen": "2026-11-30T03:25:16.262Z",
       "status": "watch"
     },
     "Dezeen": {
-      "seen": 463,
-      "kept": 295,
+      "seen": 465,
+      "kept": 297,
       "keepRate": 0.64,
       "avgSharpness": 5.5,
-      "lastSeen": "2026-11-29T03:02:43.400Z",
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "WIRED": {
@@ -71,11 +71,11 @@
       "status": "trusted"
     },
     "Dazed": {
-      "seen": 198,
+      "seen": 199,
       "kept": 115,
       "keepRate": 0.58,
-      "avgSharpness": 5.5,
-      "lastSeen": "2026-11-29T03:02:43.400Z",
+      "avgSharpness": 5.4,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "watch"
     },
     "The Film Stage": {
@@ -87,11 +87,11 @@
       "status": "trusted"
     },
     "abduzeedo.com": {
-      "seen": 176,
-      "kept": 148,
+      "seen": 177,
+      "kept": 149,
       "keepRate": 0.84,
-      "avgSharpness": 6.4,
-      "lastSeen": "2026-11-29T03:02:43.400Z",
+      "avgSharpness": 6.5,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "RogerEbert.com": {
@@ -103,11 +103,11 @@
       "status": "demoted"
     },
     "Slant Magazine Film": {
-      "seen": 152,
-      "kept": 33,
+      "seen": 156,
+      "kept": 34,
       "keepRate": 0.22,
-      "avgSharpness": 3.5,
-      "lastSeen": "2026-11-29T03:03:38.184Z",
+      "avgSharpness": 3.6,
+      "lastSeen": "2026-11-30T03:25:16.262Z",
       "status": "watch"
     },
     "Little White Lies": {
@@ -119,11 +119,11 @@
       "status": "watch"
     },
     "월간디자인": {
-      "seen": 132,
+      "seen": 133,
       "kept": 130,
       "keepRate": 0.98,
       "avgSharpness": 8,
-      "lastSeen": "2026-11-29T03:03:14.849Z",
+      "lastSeen": "2026-11-30T03:25:34.475Z",
       "status": "trusted"
     },
     "Film Comment": {
@@ -135,35 +135,35 @@
       "status": "demoted"
     },
     "It's Nice That": {
-      "seen": 106,
-      "kept": 82,
-      "keepRate": 0.77,
+      "seen": 107,
+      "kept": 83,
+      "keepRate": 0.78,
       "avgSharpness": 6.6,
-      "lastSeen": "2026-11-29T03:02:43.400Z",
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "Creative Boom": {
-      "seen": 104,
-      "kept": 85,
+      "seen": 106,
+      "kept": 87,
       "keepRate": 0.82,
-      "avgSharpness": 6.9,
-      "lastSeen": "2026-11-28T03:54:28.007Z",
+      "avgSharpness": 7,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "Ads of the World": {
-      "seen": 104,
-      "kept": 97,
+      "seen": 105,
+      "kept": 98,
       "keepRate": 0.93,
       "avgSharpness": 7.3,
-      "lastSeen": "2026-11-28T03:54:28.007Z",
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "Stash": {
-      "seen": 101,
-      "kept": 76,
+      "seen": 102,
+      "kept": 77,
       "keepRate": 0.75,
       "avgSharpness": 6.6,
-      "lastSeen": "2026-11-28T03:54:28.007Z",
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "trusted"
     },
     "Directors Notes": {
@@ -294,6 +294,14 @@
       "lastSeen": "2026-11-29T03:03:14.849Z",
       "status": "trusted"
     },
+    "trendhunter.com": {
+      "seen": 43,
+      "kept": 10,
+      "keepRate": 0.23,
+      "avgSharpness": 3.6,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
+      "status": "watch"
+    },
     "NOWNESS": {
       "seen": 43,
       "kept": 40,
@@ -302,13 +310,13 @@
       "lastSeen": "2026-11-28T03:54:28.007Z",
       "status": "trusted"
     },
-    "trendhunter.com": {
-      "seen": 42,
-      "kept": 9,
-      "keepRate": 0.21,
-      "avgSharpness": 3.5,
-      "lastSeen": "2026-11-28T03:54:28.007Z",
-      "status": "watch"
+    "productionparadise.com": {
+      "seen": 38,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1,
+      "lastSeen": "2026-11-30T03:25:16.262Z",
+      "status": "demoted"
     },
     "Vogue": {
       "seen": 34,
@@ -317,14 +325,6 @@
       "avgSharpness": 3.8,
       "lastSeen": "2026-11-29T03:03:14.849Z",
       "status": "watch"
-    },
-    "productionparadise.com": {
-      "seen": 34,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 1,
-      "lastSeen": "2026-11-29T03:03:38.184Z",
-      "status": "demoted"
     },
     "Creative Review": {
       "seen": 33,
@@ -342,6 +342,14 @@
       "lastSeen": "2026-11-28T03:55:11.053Z",
       "status": "demoted"
     },
+    "behance.net": {
+      "seen": 31,
+      "kept": 16,
+      "keepRate": 0.52,
+      "avgSharpness": 4.4,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
+      "status": "watch"
+    },
     "Rest of World": {
       "seen": 31,
       "kept": 13,
@@ -350,13 +358,13 @@
       "lastSeen": "2026-11-15T01:52:23.134Z",
       "status": "watch"
     },
-    "behance.net": {
+    "theselby.com": {
       "seen": 30,
-      "kept": 16,
-      "keepRate": 0.53,
-      "avgSharpness": 4.5,
-      "lastSeen": "2026-11-25T04:54:23.944Z",
-      "status": "watch"
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1.9,
+      "lastSeen": "2026-11-30T03:25:16.262Z",
+      "status": "demoted"
     },
     "kado.net": {
       "seen": 29,
@@ -372,14 +380,6 @@
       "keepRate": 0,
       "avgSharpness": 1,
       "lastSeen": "2026-11-24T06:00:17.524Z",
-      "status": "demoted"
-    },
-    "theselby.com": {
-      "seen": 28,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 1.9,
-      "lastSeen": "2026-11-18T03:43:17.508Z",
       "status": "demoted"
     },
     "platum.kr": {
@@ -534,6 +534,14 @@
       "lastSeen": "2026-11-12T02:57:34.286Z",
       "status": "trusted"
     },
+    "ilyo.co.kr": {
+      "seen": 15,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1.4,
+      "lastSeen": "2026-11-30T03:25:16.262Z",
+      "status": "demoted"
+    },
     "ArtAsiaPacific": {
       "seen": 15,
       "kept": 5,
@@ -557,14 +565,6 @@
       "avgSharpness": 3.4,
       "lastSeen": "2026-11-29T03:03:14.849Z",
       "status": "watch"
-    },
-    "ilyo.co.kr": {
-      "seen": 14,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 1.4,
-      "lastSeen": "2026-11-29T03:03:38.184Z",
-      "status": "demoted"
     },
     "Screen Daily": {
       "seen": 14,
@@ -597,6 +597,14 @@
       "avgSharpness": 6.1,
       "lastSeen": "2026-08-03T14:59:59.000Z",
       "status": "trusted"
+    },
+    "조선일보": {
+      "seen": 13,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2.3,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
+      "status": "demoted"
     },
     "directorslibrary.com": {
       "seen": 13,
@@ -717,14 +725,6 @@
       "avgSharpness": 2.8,
       "lastSeen": "2026-11-07T01:55:50.153Z",
       "status": "demoted"
-    },
-    "조선일보": {
-      "seen": 10,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2.4,
-      "lastSeen": "2026-10-30T01:57:20.187Z",
-      "status": "watch"
     },
     "Art of the Title": {
       "seen": 10,
@@ -878,6 +878,14 @@
       "lastSeen": "2026-08-02T14:59:59.000Z",
       "status": "watch"
     },
+    "designspotter.com": {
+      "seen": 6,
+      "kept": 5,
+      "keepRate": 0.83,
+      "avgSharpness": 6.7,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
+      "status": "trusted"
+    },
     "creativereview.co.uk": {
       "seen": 6,
       "kept": 5,
@@ -950,14 +958,6 @@
       "lastSeen": "2026-11-21T03:12:50.736Z",
       "status": "watch"
     },
-    "designspotter.com": {
-      "seen": 5,
-      "kept": 4,
-      "keepRate": 0.8,
-      "avgSharpness": 6.6,
-      "lastSeen": "2026-11-17T04:28:29.506Z",
-      "status": "watch"
-    },
     "South China Morning Post": {
       "seen": 5,
       "kept": 0,
@@ -1014,6 +1014,14 @@
       "lastSeen": "2026-09-23T14:59:59.000Z",
       "status": "watch"
     },
+    "LBB Online": {
+      "seen": 4,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
+      "status": "watch"
+    },
     "Animation World Network": {
       "seen": 4,
       "kept": 0,
@@ -1046,20 +1054,20 @@
       "lastSeen": "2026-11-02T01:31:47.771Z",
       "status": "watch"
     },
+    "designtwoply.com": {
+      "seen": 4,
+      "kept": 3,
+      "keepRate": 0.75,
+      "avgSharpness": 6.3,
+      "lastSeen": "2026-11-30T14:59:59.000Z",
+      "status": "watch"
+    },
     "동아일보": {
       "seen": 4,
       "kept": 0,
       "keepRate": 0,
       "avgSharpness": 1.8,
       "lastSeen": "2026-11-24T05:59:47.280Z",
-      "status": "watch"
-    },
-    "designtwoply.com": {
-      "seen": 4,
-      "kept": 3,
-      "keepRate": 0.75,
-      "avgSharpness": 6.3,
-      "lastSeen": "2026-11-23T10:42:35.513Z",
       "status": "watch"
     },
     "The Business of Fashion": {
@@ -1134,14 +1142,6 @@
       "lastSeen": "2026-10-26T00:19:57.394Z",
       "status": "watch"
     },
-    "LBB Online": {
-      "seen": 3,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2,
-      "lastSeen": "2026-10-18T00:01:32.454Z",
-      "status": "watch"
-    },
     "Los Angeles Review of Books": {
       "seen": 3,
       "kept": 1,
@@ -1180,6 +1180,14 @@
       "keepRate": 0.67,
       "avgSharpness": 6,
       "lastSeen": "2026-09-18T14:59:59.000Z",
+      "status": "watch"
+    },
+    "Britannica": {
+      "seen": 3,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
       "status": "watch"
     },
     "디지털투데이": {
@@ -1460,14 +1468,6 @@
       "keepRate": 0,
       "avgSharpness": 3,
       "lastSeen": "2026-09-14T14:59:59.000Z",
-      "status": "watch"
-    },
-    "Britannica": {
-      "seen": 2,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 1,
-      "lastSeen": "2026-11-03T03:29:00.167Z",
       "status": "watch"
     },
     "hypebeast.kr": {
@@ -1788,6 +1788,22 @@
       "keepRate": 0,
       "avgSharpness": 3,
       "lastSeen": "2026-09-18T14:59:59.000Z",
+      "status": "watch"
+    },
+    "ComicBookMovie.com": {
+      "seen": 1,
+      "kept": 1,
+      "keepRate": 1,
+      "avgSharpness": 8,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
+      "status": "watch"
+    },
+    "Hootsuite Blog": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 5,
+      "lastSeen": "2026-11-30T03:24:26.298Z",
       "status": "watch"
     },
     "InsightTrendsWorld": {
@@ -2324,6 +2340,38 @@
       "keepRate": 0,
       "avgSharpness": 1,
       "lastSeen": "2026-09-04T14:59:59.000Z",
+      "status": "watch"
+    },
+    "The Korea Post": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 3,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
+      "status": "watch"
+    },
+    "THE ELEC, Korea Electronics Industry Media": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
+      "status": "watch"
+    },
+    "ຂ່າວສານປະເທດລາວ": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
+      "status": "watch"
+    },
+    "easternKicks.com": {
+      "seen": 1,
+      "kept": 1,
+      "keepRate": 1,
+      "avgSharpness": 7,
+      "lastSeen": "2026-11-30T03:25:34.475Z",
       "status": "watch"
     },
     "The Detroit News": {
@@ -3945,6 +3993,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-11-30T03:28:21.057Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-11-30T03:28:13.925Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 40,
+        "done": 40,
+        "failed": 0,
+        "fulltext": 26
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 42,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-11-29T10:18:09.010Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5131,33 +5206,6 @@
       "requests": 50,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-07T08:45:14.254Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 7,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-07T08:45:04.705Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0,
-        "fulltext": 0
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 0,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5187,8 +5235,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-11-29T10:17:57.599Z",
-    "read": 0,
-    "kept": 0
+    "at": "2026-11-30T03:28:13.925Z",
+    "read": 40,
+    "kept": 15
   }
 }

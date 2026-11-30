@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T03:23:50.110Z",
+  "generatedAt": "2026-11-30T11:30:00.850Z",
   "sourceCount": 258,
-  "itemCount": 58523,
+  "itemCount": 58624,
   "sources": {
     "adweek.com": {
       "host": "adweek.com",
@@ -1904,7 +1904,7 @@
       "sourceBookmarkUrl": "http://www.gettyimageskorea.com/_Intro/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:18.508Z",
+      "checkedAt": "2026-11-30T11:29:38.714Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1919,10 +1919,10 @@
       "sourceBookmarkUrl": "https://www.giantant.ca/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:20.087Z",
-      "status": "empty",
-      "discovered": 0,
-      "added": 0,
+      "checkedAt": "2026-11-30T11:29:40.202Z",
+      "status": "indexed",
+      "discovered": 1,
+      "added": 1,
       "sitemapCount": 2,
       "errors": [
         "sitemap https://www.giantant.ca/sitemap_index.xml: HTTP 404"
@@ -1933,7 +1933,7 @@
       "sourceBookmarkUrl": "https://komboh.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:21.762Z",
+      "checkedAt": "2026-11-30T11:29:41.746Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1950,7 +1950,7 @@
       "sourceBookmarkUrl": "https://pixabay.com/ko/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:22.969Z",
+      "checkedAt": "2026-11-30T11:29:42.877Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1967,7 +1967,7 @@
       "sourceBookmarkUrl": "http://www.raysoda.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:27.044Z",
+      "checkedAt": "2026-11-30T11:29:47.389Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1983,7 +1983,7 @@
       "sourceBookmarkUrl": "https://www.rosestallard.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:28.743Z",
+      "checkedAt": "2026-11-30T11:29:49.085Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -1997,7 +1997,7 @@
       "sourceBookmarkUrl": "https://savee.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:31.503Z",
+      "checkedAt": "2026-11-30T11:29:51.833Z",
       "status": "indexed",
       "discovered": 100,
       "added": 100,
@@ -2011,7 +2011,7 @@
       "sourceBookmarkUrl": "https://www.semipermanent.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-17T10:39:34.193Z",
+      "checkedAt": "2026-11-30T11:29:54.726Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -2026,7 +2026,7 @@
       "sourceBookmarkUrl": "https://www.sinato.jp/en/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-18T03:41:29.515Z",
+      "checkedAt": "2026-11-30T11:29:57.609Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
@@ -2042,12 +2042,17 @@
       "sourceBookmarkUrl": "http://smadani.com/",
       "sourceFolder": "design",
       "priorityTier": "C",
-      "checkedAt": "2026-11-18T03:41:33.494Z",
+      "checkedAt": "2026-11-30T11:29:59.676Z",
       "status": "empty",
       "discovered": 0,
       "added": 0,
-      "sitemapCount": 6,
-      "errors": []
+      "sitemapCount": 2,
+      "errors": [
+        "robots: fetch failed",
+        "home: fetch failed",
+        "sitemap http://smadani.com/sitemap.xml: fetch failed",
+        "sitemap http://smadani.com/sitemap_index.xml: fetch failed"
+      ]
     },
     "thenationalgrid.com.au": {
       "host": "thenationalgrid.com.au",
@@ -3746,6 +3751,2410 @@
         "evidence": "Mit ihrem Buch NEXT SOCIETY stellt Ioanna Gogolin eine zentrale Frage: Wie wollen wir morgen leben – und was müssen wir",
         "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 표면에 드러난 변화 하나를 뽑아두세요.",
         "creativeUse": "‘NEXT SOCIETY: Warum wir die Zukunft neu denken müssen’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-647ea9f62fdde24dcc93",
+      "title": "alexleduc",
+      "url": "https://savee.com/alexleduc",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘alexleduc’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ca16983592ed00b41053",
+      "title": "ander",
+      "url": "https://savee.com/ander",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘ander’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-b246a3164be1f7a0da77",
+      "title": "andrewboria design",
+      "url": "https://savee.com/andrewboria_design",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "design-system",
+          "photography"
+        ],
+        "topicLabels": [
+          "디자인 언어",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 디자인 언어의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘andrewboria design’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-2a77e8a12f9bc1d54d21",
+      "title": "dayvisonsb",
+      "url": "https://savee.com/dayvisonsb",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘dayvisonsb’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-97e5d98231244154627e",
+      "title": "elaleph15",
+      "url": "https://savee.com/elaleph15",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘elaleph15’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-93dc2e23b5f0e67d789c",
+      "title": "felbar",
+      "url": "https://savee.com/felbar",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘felbar’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-118c65671e467ee061ba",
+      "title": "fernando",
+      "url": "https://savee.com/fernando",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘fernando’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0267b2ef548bb2d462c8",
+      "title": "gilhuybrecht",
+      "url": "https://savee.com/gilhuybrecht",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘gilhuybrecht’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-43390f2b5ce79b0cf082",
+      "title": "marlonb",
+      "url": "https://savee.com/marlonb",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘marlonb’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-161d6d1ed609197416ef",
+      "title": "millersota",
+      "url": "https://savee.com/millersota",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘millersota’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c640ba25e1d5f4064f9d",
+      "title": "notbadsgnnnnn",
+      "url": "https://savee.com/notbadsgnnnnn",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘notbadsgnnnnn’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-aa57112251b521b2d1d0",
+      "title": "numosis",
+      "url": "https://savee.com/numosis",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘numosis’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-972da475b013e763cb8d",
+      "title": "ordnryz",
+      "url": "https://savee.com/ordnryz",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘ordnryz’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-09d639f0d8471f4f848c",
+      "title": "paolavives",
+      "url": "https://savee.com/paolavives",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘paolavives’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ab3d43d9af96b80acfd7",
+      "title": "peggywang",
+      "url": "https://savee.com/peggywang",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘peggywang’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f93ebc36418cb371cb38",
+      "title": "robsven",
+      "url": "https://savee.com/robsven",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘robsven’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c535de7667fd12febede",
+      "title": "schoenberger work",
+      "url": "https://savee.com/schoenberger_work",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘schoenberger work’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a25b13936a115c1191d1",
+      "title": "skvarenina",
+      "url": "https://savee.com/skvarenina",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘skvarenina’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6b62802a255320c197b4",
+      "title": "3284",
+      "url": "https://savee.com/3284",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘3284’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6177dfbde444690df31c",
+      "title": "andrefilmes",
+      "url": "https://savee.com/andrefilmes",
+      "host": "savee.com",
+      "kind": "video",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘andrefilmes’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3fa5992ef5cf464a0a8b",
+      "title": "arthurmillerr",
+      "url": "https://savee.com/arthurmillerr",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘arthurmillerr’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4746b41819a94aa437bf",
+      "title": "beardedalien",
+      "url": "https://savee.com/beardedalien",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘beardedalien’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f42d2e7f5d23fb738692",
+      "title": "benmillarcole",
+      "url": "https://savee.com/benmillarcole",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘benmillarcole’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-41ad17e6ae9d124dd1be",
+      "title": "berklee",
+      "url": "https://savee.com/berklee",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘berklee’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-cfd2759711c0abca062e",
+      "title": "blamebento",
+      "url": "https://savee.com/blamebento",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘blamebento’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ed4fe55720c94e963f2a",
+      "title": "charlesfulford",
+      "url": "https://savee.com/charlesfulford",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘charlesfulford’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0ecb6821f21a701b02f9",
+      "title": "chvrlesjr",
+      "url": "https://savee.com/chvrlesjr",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘chvrlesjr’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f1cab02665062f350d7b",
+      "title": "danrobinsonphoto",
+      "url": "https://savee.com/danrobinsonphoto",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘danrobinsonphoto’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-bdafa796246ccf45a275",
+      "title": "design ebraun",
+      "url": "https://savee.com/design_ebraun",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "design-system",
+          "photography"
+        ],
+        "topicLabels": [
+          "디자인 언어",
+          "사진과 이미지"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 디자인 언어의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘design ebraun’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-024b86ff1d62fd773653",
+      "title": "fabioooliveira",
+      "url": "https://savee.com/fabioooliveira",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘fabioooliveira’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-486c92596db4381ae6e7",
+      "title": "ferrmatheus",
+      "url": "https://savee.com/ferrmatheus",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘ferrmatheus’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-e5fd83b9b58f1a053835",
+      "title": "filipk001",
+      "url": "https://savee.com/filipk001",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘filipk001’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-2fca0a4290d333a92319",
+      "title": "floriancario",
+      "url": "https://savee.com/floriancario",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘floriancario’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3ff818966e44d7adfc8d",
+      "title": "gkatz",
+      "url": "https://savee.com/gkatz",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘gkatz’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-629bc7a822cc156115b4",
+      "title": "hanskurihara",
+      "url": "https://savee.com/hanskurihara",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘hanskurihara’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-b6823c03750e53c6b82f",
+      "title": "heejukim",
+      "url": "https://savee.com/heejukim",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘heejukim’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-506037c49b8e76476fc7",
+      "title": "jamiesyke",
+      "url": "https://savee.com/jamiesyke",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘jamiesyke’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c6a9522243780ee3e9a3",
+      "title": "johanngoossen",
+      "url": "https://savee.com/johanngoossen",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘johanngoossen’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-17cef401a45e3f2646d1",
+      "title": "jonsamwell",
+      "url": "https://savee.com/jonsamwell",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘jonsamwell’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-57bb19fc783bab3bfdaf",
+      "title": "juan",
+      "url": "https://savee.com/juan",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘juan’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0660ba72bf4280f24ff5",
+      "title": "kshitij",
+      "url": "https://savee.com/kshitij",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘kshitij’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-543591a15a61688acbb9",
+      "title": "lempicka",
+      "url": "https://savee.com/lempicka",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘lempicka’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d73a22ab9debbb4b74a4",
+      "title": "luisgonzalez",
+      "url": "https://savee.com/luisgonzalez",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘luisgonzalez’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a09ce85bdad00a5ac1bc",
+      "title": "maggieri",
+      "url": "https://savee.com/maggieri",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘maggieri’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-65d04ab52bc9dacf6926",
+      "title": "maicle",
+      "url": "https://savee.com/maicle",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘maicle’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-063bf38c604d61df0931",
+      "title": "matteus r",
+      "url": "https://savee.com/matteus_r",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘matteus r’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5fb17ebe6ff4072c5553",
+      "title": "maxpower",
+      "url": "https://savee.com/maxpower",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘maxpower’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-0940a46ab947d4487ba2",
+      "title": "michaelt",
+      "url": "https://savee.com/michaelt",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘michaelt’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d4e2e866c5b71b5b64d1",
+      "title": "midget",
+      "url": "https://savee.com/midget",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘midget’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f281a98b53158381141c",
+      "title": "mortensen",
+      "url": "https://savee.com/mortensen",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘mortensen’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a9c627dfe34e2ce2dff5",
+      "title": "odudugomes",
+      "url": "https://savee.com/odudugomes",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘odudugomes’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-dc56304a652bb3fc96a9",
+      "title": "peytonsteele",
+      "url": "https://savee.com/peytonsteele",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘peytonsteele’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6549186f8d86ddc85dd4",
+      "title": "pvsh",
+      "url": "https://savee.com/pvsh",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘pvsh’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-6b5799b172699cf173c1",
+      "title": "radekprosniak",
+      "url": "https://savee.com/radekprosniak",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘radekprosniak’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c01bca4936d10c24acc5",
+      "title": "roguexvhs",
+      "url": "https://savee.com/roguexvhs",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘roguexvhs’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-9bddc419d6370b5353d6",
+      "title": "samcorlett",
+      "url": "https://savee.com/samcorlett",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘samcorlett’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-bde4d1b9d19ef98752a9",
+      "title": "sanshoots",
+      "url": "https://savee.com/sanshoots",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘sanshoots’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d72d6fb0a324974a71e2",
+      "title": "thekidsyd",
+      "url": "https://savee.com/thekidsyd",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘thekidsyd’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-17f25dc8495c4a39d221",
+      "title": "xoter",
+      "url": "https://savee.com/xoter",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘xoter’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-098202786a4ce5508d98",
+      "title": "zinho works",
+      "url": "https://savee.com/zinho_works",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-28T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘zinho works’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -6954,6 +9363,286 @@
         "evidence": "( TrendHunter.com ) Scalable aerospace electronics printing is advancing as Electroninks and Integrated Deposition Solutions (IDS) develop a manufacturing process that reduces production time by 73%.",
         "insight": "남길 이유는 문화와 시대 감각의 반복 가능한 기준이 있기 때문입니다. 에서 제작 순서와 제약 하나를 뽑아두세요.",
         "creativeUse": "‘Scalable Aerospace Electronics Printing - Electroninks and IDS Reduce Production Time b...’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-45169017ce924fc785af",
+      "title": "brenoog",
+      "url": "https://savee.com/brenoog",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘brenoog’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-7e4557736d532cb94864",
+      "title": "calefe",
+      "url": "https://savee.com/calefe",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘calefe’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-fe1a29b38051671dea8d",
+      "title": "christofferhh",
+      "url": "https://savee.com/christofferhh",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘christofferhh’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-9588d1771e6ab89db247",
+      "title": "craftedbyjaime",
+      "url": "https://savee.com/craftedbyjaime",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘craftedbyjaime’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-103bb621feb3c9a75b8e",
+      "title": "matejferlic",
+      "url": "https://savee.com/matejferlic",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘matejferlic’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3ac0c5fb931ecb30e6e7",
+      "title": "nicco",
+      "url": "https://savee.com/nicco",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘nicco’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3c271db2a0505f5edb6f",
+      "title": "raphabarreto",
+      "url": "https://savee.com/raphabarreto",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-27T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘raphabarreto’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -13089,6 +15778,126 @@
       }
     },
     {
+      "id": "history-3900b91a4ae68786a16f",
+      "title": "brunovalenca",
+      "url": "https://savee.com/brunovalenca",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-26T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘brunovalenca’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-f14278480ca46188d3ee",
+      "title": "dandara",
+      "url": "https://savee.com/dandara",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-26T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘dandara’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c0055b4393625b42ead2",
+      "title": "sudosa",
+      "url": "https://savee.com/sudosa",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-26T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘sudosa’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-5c820a81cb141a745077",
       "title": "[리뷰 URL 취합] 지우러 가는 길",
       "url": "https://artinsight.co.kr/news/view.php?no=83465",
@@ -18866,6 +21675,206 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘mcgarrybowen appoints jason gonsalves as uk ceo’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-4f609414a640fc18dbe7",
+      "title": "emanuel guerth",
+      "url": "https://savee.com/emanuel_guerth",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-25T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘emanuel guerth’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-dfb6660d8839176f5cad",
+      "title": "jlucasrios",
+      "url": "https://savee.com/jlucasrios",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-25T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘jlucasrios’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-536262e7618ac40fbc5f",
+      "title": "loftiness",
+      "url": "https://savee.com/loftiness",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-25T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘loftiness’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-a06adb1e6b8d945683ec",
+      "title": "mikey",
+      "url": "https://savee.com/mikey",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-25T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘mikey’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-360fa134c63f9de40b05",
+      "title": "thomasnebesar",
+      "url": "https://savee.com/thomasnebesar",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-25T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘thomasnebesar’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -32511,6 +35520,206 @@
       }
     },
     {
+      "id": "history-0a04a2fc2d1090a4efd2",
+      "title": "desanz",
+      "url": "https://savee.com/desanz",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-24T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘desanz’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-85d65035792ecf1053ac",
+      "title": "jdubs",
+      "url": "https://savee.com/jdubs",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-24T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘jdubs’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-7593605799fe38d9c689",
+      "title": "pauljrhudson",
+      "url": "https://savee.com/pauljrhudson",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-24T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘pauljrhudson’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c0fb15fc8a6102dd998e",
+      "title": "prdsn",
+      "url": "https://savee.com/prdsn",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-24T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘prdsn’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-c1c5767ea34b0531101c",
+      "title": "yan esteves",
+      "url": "https://savee.com/yan_esteves_",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-24T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘yan esteves’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-aeaae39af93e6d4aa581",
       "title": "471314",
       "url": "https://notefolio.net/muzz-lab/471314",
@@ -36870,6 +40079,126 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘nigel morris to leave dentsu aegis network after 26 years’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-62426101603eb995f77d",
+      "title": "knives52",
+      "url": "https://savee.com/knives52",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-23T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘knives52’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-e669ad600733d028bf69",
+      "title": "nima",
+      "url": "https://savee.com/nima",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-23T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘nima’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-af4f7e4d8ac25f2b84ae",
+      "title": "regiss p",
+      "url": "https://savee.com/regiss_p",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-23T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘regiss p’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -48783,6 +52112,46 @@
       }
     },
     {
+      "id": "history-ab5567fc7dc0d0c81b5a",
+      "title": "adammmorris",
+      "url": "https://savee.com/adammmorris",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-22T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘adammmorris’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-73d7e59d2bce4f117344",
       "title": "반도체 품은 용인, 이제는 관광이다…용인시, 무장애 관광으로 마이스 산업 시동",
       "url": "https://tournews21.com/news/articleView.html?idxno=149064",
@@ -59210,6 +62579,86 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘583039’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-cef32a9391fb6d990c48",
+      "title": "aleciagroom",
+      "url": "https://savee.com/aleciagroom",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-21T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘aleciagroom’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-269b025a0ad2436b1cc4",
+      "title": "philrevell",
+      "url": "https://savee.com/philrevell",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-21T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘philrevell’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -71720,6 +75169,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘outdoor a frame sidewalk sign psd mockup’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-ff0a27a4f51e26e01b6b",
+      "title": "tiffaniemazellier",
+      "url": "https://savee.com/tiffaniemazellier",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-20T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘tiffaniemazellier’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -85367,6 +88856,46 @@
       }
     },
     {
+      "id": "history-018cc8c47408c9d24dba",
+      "title": "patron toolkit",
+      "url": "https://giantant.ca/patron-toolkit",
+      "host": "giantant.ca",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://www.giantant.ca/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-18T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://www.giantant.ca/sitemap.xml",
+      "indexedAt": "2026-11-30T11:29:40.197Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘patron toolkit’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-6afcec332f56f09ea1a3",
       "title": "Dancing on Osees",
       "url": "https://vimeo.com/channels/staffpicks/1236237071",
@@ -93589,6 +97118,46 @@
       }
     },
     {
+      "id": "history-71e84a17eeb46d82ed01",
+      "title": "monika",
+      "url": "https://savee.com/monika",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-17T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘monika’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-6de61fd97169134acd87",
       "title": "nooneswatching",
       "url": "https://savee.com/nooneswatching",
@@ -99128,6 +102697,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘franko’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-5f0890236211115b20d0",
+      "title": "grahamthunder",
+      "url": "https://savee.com/grahamthunder",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-15T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘grahamthunder’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -108077,6 +111686,46 @@
       }
     },
     {
+      "id": "history-1f70304805f308292a13",
+      "title": "asimvarol",
+      "url": "https://savee.com/asimvarol",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-14T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘asimvarol’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-b7e8b5d76dcc30d9faaa",
       "title": "azoubel",
       "url": "https://savee.com/azoubel",
@@ -113437,6 +117086,46 @@
       }
     },
     {
+      "id": "history-9dd79f01ad43cccce157",
+      "title": "biljur",
+      "url": "https://savee.com/biljur",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-13T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘biljur’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-c39d3a66fa2d4911a26f",
       "title": "dave schnupp",
       "url": "https://savee.com/dave_schnupp",
@@ -113514,6 +117203,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘gui muniz’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-dd273559181e233715f9",
+      "title": "jenn",
+      "url": "https://savee.com/jenn",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-13T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘jenn’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -178649,6 +182378,86 @@
       }
     },
     {
+      "id": "history-4258bac3c9a5f9ce4db7",
+      "title": "bobaird",
+      "url": "https://savee.com/bobaird",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-07T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘bobaird’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-3ead99c3f0e044732cd9",
+      "title": "patfoley",
+      "url": "https://savee.com/patfoley",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-07T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘patfoley’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-4f29da2105d2f669f17a",
       "title": "susie wiles trump women",
       "url": "https://nytimes.com/2026/11/06/us/politics/susie-wiles-trump-women.html",
@@ -197162,6 +200971,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘lealissu’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d22804017d2c8b919ea7",
+      "title": "lucile atr",
+      "url": "https://savee.com/lucile_atr",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-11-04T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘lucile atr’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -217885,6 +221734,46 @@
       }
     },
     {
+      "id": "history-338da6ea398ef4a694f4",
+      "title": "mramassini",
+      "url": "https://savee.com/mramassini",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-10-31T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘mramassini’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-52f6f183fa90afd46d77",
       "title": "mshimon",
       "url": "https://savee.com/mshimon",
@@ -222170,6 +226059,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘raebeci’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-91a010c589bd81cc7db9",
+      "title": "ttwozy",
+      "url": "https://savee.com/ttwozy",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-10-30T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘ttwozy’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -231200,6 +235129,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘isaiahsmithx’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-d652af5a10d736c0609d",
+      "title": "ivandesales",
+      "url": "https://savee.com/ivandesales",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-10-29T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘ivandesales’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {
@@ -594979,6 +598948,46 @@
       }
     },
     {
+      "id": "history-6f303efbdc461ec44637",
+      "title": "anniecate",
+      "url": "https://savee.com/anniecate",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-09-17T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘anniecate’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
       "id": "history-a127d1999a180a0093ad",
       "title": "arthurchance",
       "url": "https://savee.com/arthurchance",
@@ -595016,6 +599025,46 @@
         "evidence": "",
         "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
         "creativeUse": "‘arthurchance’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
+      }
+    },
+    {
+      "id": "history-064bab2292d77bb64c74",
+      "title": "elirae",
+      "url": "https://savee.com/elirae",
+      "host": "savee.com",
+      "kind": "web",
+      "sourceFolder": "design",
+      "sourceLayer": "history",
+      "sourceCategory": "design",
+      "region": "personal",
+      "path": "북마크바 / design / 사진찾기 / 과거 아카이브",
+      "trustReason": "Public archive item discovered from a user-bookmarked source.",
+      "sourceBookmarkUrl": "https://savee.com/",
+      "description": "",
+      "image": "",
+      "publishedAt": null,
+      "modifiedAt": "2026-09-17T00:00:00.000Z",
+      "discoveryMethod": "sitemap",
+      "discoveryUrl": "https://savee.com/sitemaps/users-1.xml",
+      "indexedAt": "2026-11-30T11:29:51.802Z",
+      "contentInsight": {
+        "version": "role-analysis-v2",
+        "engine": "role-aware-rules",
+        "tone": "friendly-sharp-v1",
+        "role": "history",
+        "roleLabel": "개인 아카이브",
+        "topics": [
+          "culture-signal"
+        ],
+        "topicLabels": [
+          "문화와 시대 감각"
+        ],
+        "method": "observation",
+        "analysisFocus": "observation",
+        "confidence": "title-only",
+        "evidence": "",
+        "insight": "아직 제목과 주소만 확인된 자료입니다. 원문에서 문화와 시대 감각의 실제 제작 판단 하나를 찾은 뒤 사용하세요.",
+        "creativeUse": "‘elirae’에서 반복할 규칙 하나와 이번 작업에서 바꿀 변수 하나만 카드로 남겨보세요."
       }
     },
     {

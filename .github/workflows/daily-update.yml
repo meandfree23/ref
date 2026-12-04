@@ -79,6 +79,9 @@ jobs:
       - name: Re-check duplicates after backfill
         run: node scripts/dedupe-archives.mjs
 
+      - name: Compact and check bookmark history before first commit
+        run: node scripts/guard-bookmark-history-size.mjs --compact
+
       - name: Commit collected references first
         run: |
           git config user.name "github-actions[bot]"
@@ -103,6 +106,9 @@ jobs:
 
       - name: Publish guard (refuse broken or shrinking data)
         run: node scripts/verify-site-data.mjs
+
+      - name: Check bookmark history again before final commit
+        run: node scripts/guard-bookmark-history-size.mjs
 
       - name: Commit and push
         run: |

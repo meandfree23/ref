@@ -42,8 +42,27 @@ export function writeBookmarkHistoryIndex(index) {
     sources: index.sources || {},
     items,
   };
-  const temporaryPath = `${bookmarkHistoryPath}.tmp`;
-  fs.writeFileSync(temporaryPath, `${JSON.stringify(payload, null, 2)}\n`);
-  fs.renameSync(temporaryPath, bookmarkHistoryPath);
+  writeCompactIndex(payload);
   return payload;
+}
+
+function writeCompactIndex(payload) {
+  const temporaryPath = `${bookmarkHistoryPath}.tmp`;
+  fs.writeFileSync(temporaryPath, `${JSON.stringify(payload)}\n`);
+  fs.renameSync(temporaryPath, bookmarkHistoryPath);
+}
+
+// Migrate the checked-in pretty-printed index even when collection does not
+// call the writer. Do not normalize, reorder, deduplicate or change metadata.
+export function compactLegacyBookmarkHistoryIndex() {
+  const fd = fs.openSync(bookmarkHistoryPath, "r");
+  const prefix = Buffer.alloc(2);
+  try {
+    fs.readSync(fd, prefix);
+  } finally {
+    fs.closeSync(fd);
+  }
+  if (prefix[0] !== 0x7b || prefix[1] !== 0x0a) return false;
+  writeCompactIndex(JSON.parse(fs.readFileSync(bookmarkHistoryPath, "utf8")));
+  return true;
 }

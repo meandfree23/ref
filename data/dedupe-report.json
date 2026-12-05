@@ -1,16 +1,11 @@
 {
-  "runId": "47474247909",
-  "runAt": "2026-12-05T03:40:15.918Z",
+  "runId": "47510285541",
+  "runAt": "2026-12-05T10:40:00.574Z",
   "removedByTab": {
     "updates": 0,
-    "korean-code": 1,
+    "korean-code": 0,
     "cinema": 0
   },
-  "removed": 1,
-  "examples": [
-    {
-      "removed": "korean-code@2026-12-04 https://www.dazeddigital.com/music/article/70013/1/k-pop-has-generative-ai-problem-glxe-suno",
-      "kept": "updates@2026-12-01 https://www.dazeddigital.com/music/article/70013/1/k-pop-has-generative-ai-problem-glxe-suno?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=will-ai-conquer-k-pop"
-    }
-  ]
+  "removed": 0,
+  "examples": []
 }

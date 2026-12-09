@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:48:02.354Z",
+  "generatedAt": "2026-12-09T14:49:02.485Z",
   "model": "gemini-embedding-001",
   "dimensions": 256,
   "shards": [
@@ -40,7 +40,7 @@
     },
     {
       "name": "history",
-      "count": 60483,
+      "count": 60834,
       "vectorised": 0
     }
   ]

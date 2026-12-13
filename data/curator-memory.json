@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:39:34.065Z",
+  "updatedAt": "2026-12-13T09:43:04.003Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -111,8 +111,8 @@
       "status": "watch"
     },
     "월간디자인": {
-      "seen": 164,
-      "kept": 160,
+      "seen": 165,
+      "kept": 161,
       "keepRate": 0.98,
       "avgSharpness": 7.9,
       "lastSeen": "2026-12-13T09:39:31.851Z",
@@ -782,6 +782,14 @@
       "lastSeen": "2026-12-13T09:39:31.851Z",
       "status": "watch"
     },
+    "Hypebeast": {
+      "seen": 9,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2.8,
+      "lastSeen": "2026-12-13T09:39:31.851Z",
+      "status": "demoted"
+    },
     "더파마뉴스": {
       "seen": 9,
       "kept": 0,
@@ -869,14 +877,6 @@
       "avgSharpness": 5.8,
       "lastSeen": "2026-12-01T10:50:10.113Z",
       "status": "trusted"
-    },
-    "Hypebeast": {
-      "seen": 8,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2.9,
-      "lastSeen": "2026-11-08T01:26:13.400Z",
-      "status": "watch"
     },
     "odalisquemagazine.com": {
       "seen": 7,
@@ -2438,6 +2438,22 @@
       "lastSeen": "2026-12-13T09:39:31.851Z",
       "status": "watch"
     },
+    "NewsBreak: Local News & Alerts": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1,
+      "lastSeen": "2026-12-13T09:39:31.851Z",
+      "status": "watch"
+    },
+    "www.razonysaber.com": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2,
+      "lastSeen": "2026-12-13T09:39:31.851Z",
+      "status": "watch"
+    },
     "재경일보": {
       "seen": 1,
       "kept": 0,
@@ -2644,6 +2660,14 @@
       "keepRate": 0,
       "avgSharpness": 3,
       "lastSeen": "2026-12-01T19:11:58.419Z",
+      "status": "watch"
+    },
+    "FOX4KC.com": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1,
+      "lastSeen": "2026-12-01T14:59:59.000Z",
       "status": "watch"
     },
     "Nexus Point News": {
@@ -4281,6 +4305,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-13T09:40:41.220Z",
+      "agent": "signal",
+      "hypotheses": 3,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 3
+    },
+    {
+      "at": "2026-12-13T09:40:15.862Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 4,
+        "done": 4,
+        "failed": 0,
+        "fulltext": 3
+      },
+      "backfill": {
+        "candidates": 1,
+        "done": 1,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 5,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-12T16:54:56.808Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5467,33 +5518,6 @@
       "requests": 1,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-18T03:45:57.575Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 6,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-18T03:45:50.497Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 53,
-        "done": 53,
-        "failed": 0,
-        "fulltext": 34
-      },
-      "backfill": {
-        "candidates": 3,
-        "done": 3,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 58,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5523,8 +5547,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-12T16:54:48.601Z",
-    "read": 41,
-    "kept": 24
+    "at": "2026-12-13T09:40:15.862Z",
+    "read": 5,
+    "kept": 1
   }
 }

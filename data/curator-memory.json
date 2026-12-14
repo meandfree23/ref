@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:59:30.419Z",
+  "updatedAt": "2026-12-14T10:04:03.946Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -111,11 +111,11 @@
       "status": "watch"
     },
     "월간디자인": {
-      "seen": 165,
-      "kept": 161,
+      "seen": 168,
+      "kept": 164,
       "keepRate": 0.98,
       "avgSharpness": 7.9,
-      "lastSeen": "2026-12-13T09:39:31.851Z",
+      "lastSeen": "2026-12-14T09:59:28.170Z",
       "status": "trusted"
     },
     "Little White Lies": {
@@ -191,11 +191,11 @@
       "status": "watch"
     },
     "Korea JoongAng Daily": {
-      "seen": 90,
-      "kept": 33,
+      "seen": 91,
+      "kept": 34,
       "keepRate": 0.37,
-      "avgSharpness": 4.1,
-      "lastSeen": "2026-12-06T03:13:32.213Z",
+      "avgSharpness": 4.2,
+      "lastSeen": "2026-12-14T09:59:28.170Z",
       "status": "watch"
     },
     "The Korea Times": {
@@ -558,6 +558,14 @@
       "lastSeen": "2026-12-14T09:59:28.170Z",
       "status": "watch"
     },
+    "헤럴드경제": {
+      "seen": 16,
+      "kept": 4,
+      "keepRate": 0.25,
+      "avgSharpness": 3.6,
+      "lastSeen": "2026-12-14T09:59:28.170Z",
+      "status": "watch"
+    },
     "ArtAsiaPacific": {
       "seen": 16,
       "kept": 6,
@@ -612,14 +620,6 @@
       "keepRate": 0.47,
       "avgSharpness": 4.5,
       "lastSeen": "2026-12-10T10:23:20.188Z",
-      "status": "watch"
-    },
-    "헤럴드경제": {
-      "seen": 15,
-      "kept": 4,
-      "keepRate": 0.27,
-      "avgSharpness": 3.7,
-      "lastSeen": "2026-12-05T03:39:12.637Z",
       "status": "watch"
     },
     "ArchDaily": {
@@ -950,6 +950,14 @@
       "lastSeen": "2026-09-26T14:59:59.000Z",
       "status": "trusted"
     },
+    "ArtReview": {
+      "seen": 6,
+      "kept": 2,
+      "keepRate": 0.33,
+      "avgSharpness": 3.3,
+      "lastSeen": "2026-12-14T09:59:28.170Z",
+      "status": "watch"
+    },
     "동아일보": {
       "seen": 6,
       "kept": 0,
@@ -1046,14 +1054,6 @@
       "lastSeen": "2026-11-02T01:31:47.771Z",
       "status": "watch"
     },
-    "ArtReview": {
-      "seen": 5,
-      "kept": 1,
-      "keepRate": 0.2,
-      "avgSharpness": 2.8,
-      "lastSeen": "2026-10-24T00:40:11.829Z",
-      "status": "watch"
-    },
     "Tech Times": {
       "seen": 5,
       "kept": 1,
@@ -1094,12 +1094,20 @@
       "lastSeen": "2026-10-23T00:39:39.355Z",
       "status": "watch"
     },
+    "Protein Production Technology International": {
+      "seen": 4,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2.3,
+      "lastSeen": "2026-12-14T09:59:28.170Z",
+      "status": "watch"
+    },
     "designtwoply.com": {
       "seen": 4,
-      "kept": 3,
-      "keepRate": 0.75,
-      "avgSharpness": 6.3,
-      "lastSeen": "2026-12-14T09:59:28.170Z",
+      "kept": 4,
+      "keepRate": 1,
+      "avgSharpness": 7.3,
+      "lastSeen": "2026-12-13T14:59:59.000Z",
       "status": "watch"
     },
     "Aju Press": {
@@ -1276,14 +1284,6 @@
       "keepRate": 0.33,
       "avgSharpness": 3.7,
       "lastSeen": "2026-12-04T11:04:41.355Z",
-      "status": "watch"
-    },
-    "Protein Production Technology International": {
-      "seen": 3,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2.3,
-      "lastSeen": "2026-12-01T10:50:10.113Z",
       "status": "watch"
     },
     "Asia News Network": {
@@ -1547,6 +1547,14 @@
       "kept": 1,
       "keepRate": 0.5,
       "avgSharpness": 5,
+      "lastSeen": "2026-12-14T09:59:28.170Z",
+      "status": "watch"
+    },
+    "Agroberichten Buitenland": {
+      "seen": 2,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 2.5,
       "lastSeen": "2026-12-14T09:59:28.170Z",
       "status": "watch"
     },
@@ -2759,14 +2767,6 @@
       "status": "watch"
     },
     "The Malaysian Reserve": {
-      "seen": 1,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2,
-      "lastSeen": "2026-11-28T03:55:11.053Z",
-      "status": "watch"
-    },
-    "Agroberichten Buitenland": {
       "seen": 1,
       "kept": 0,
       "keepRate": 0,
@@ -4313,6 +4313,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-14T10:01:02.935Z",
+      "agent": "signal",
+      "hypotheses": 3,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 3
+    },
+    {
+      "at": "2026-12-14T10:00:33.036Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 9,
+        "done": 9,
+        "failed": 0,
+        "fulltext": 9
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 13,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-13T15:59:26.890Z",
       "agent": "signal",
       "hypotheses": 3,
@@ -5499,33 +5526,6 @@
       "requests": 5,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-19T03:24:39.045Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 7,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-19T03:24:32.876Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 39,
-        "done": 39,
-        "failed": 0,
-        "fulltext": 26
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 45,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5555,8 +5555,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-13T15:59:14.236Z",
-    "read": 36,
-    "kept": 16
+    "at": "2026-12-14T10:00:33.036Z",
+    "read": 9,
+    "kept": 6
   }
 }

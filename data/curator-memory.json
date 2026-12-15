@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:36:22.458Z",
+  "updatedAt": "2026-12-15T21:40:04.112Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -303,10 +303,10 @@
       "status": "watch"
     },
     "Designboom": {
-      "seen": 48,
-      "kept": 30,
-      "keepRate": 0.63,
-      "avgSharpness": 5.8,
+      "seen": 47,
+      "kept": 29,
+      "keepRate": 0.62,
+      "avgSharpness": 5.7,
       "lastSeen": "2026-12-15T16:01:39.090Z",
       "status": "trusted"
     },
@@ -398,14 +398,6 @@
       "lastSeen": "2026-11-30T03:25:16.262Z",
       "status": "demoted"
     },
-    "K-ARTNOW": {
-      "seen": 29,
-      "kept": 12,
-      "keepRate": 0.41,
-      "avgSharpness": 4.7,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
-      "status": "watch"
-    },
     "Promonews": {
       "seen": 28,
       "kept": 23,
@@ -413,6 +405,14 @@
       "avgSharpness": 6.7,
       "lastSeen": "2026-12-14T17:19:12.270Z",
       "status": "trusted"
+    },
+    "K-ARTNOW": {
+      "seen": 28,
+      "kept": 11,
+      "keepRate": 0.39,
+      "avgSharpness": 4.5,
+      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "status": "watch"
     },
     "Seoul Economic Daily": {
       "seen": 28,
@@ -510,6 +510,14 @@
       "lastSeen": "2026-11-29T03:03:38.184Z",
       "status": "trusted"
     },
+    "Ocula": {
+      "seen": 20,
+      "kept": 1,
+      "keepRate": 0.05,
+      "avgSharpness": 2.3,
+      "lastSeen": "2026-12-15T14:59:59.000Z",
+      "status": "demoted"
+    },
     "lapa.ninja": {
       "seen": 19,
       "kept": 6,
@@ -548,14 +556,6 @@
       "keepRate": 0.41,
       "avgSharpness": 4.8,
       "lastSeen": "2026-12-15T16:01:39.090Z",
-      "status": "watch"
-    },
-    "Ocula": {
-      "seen": 17,
-      "kept": 1,
-      "keepRate": 0.06,
-      "avgSharpness": 2.2,
-      "lastSeen": "2026-11-15T09:17:11.510Z",
       "status": "watch"
     },
     "film-grab.com": {
@@ -1104,9 +1104,9 @@
     },
     "designtwoply.com": {
       "seen": 4,
-      "kept": 4,
-      "keepRate": 1,
-      "avgSharpness": 7.3,
+      "kept": 3,
+      "keepRate": 0.75,
+      "avgSharpness": 6.3,
       "lastSeen": "2026-12-15T14:59:59.000Z",
       "status": "watch"
     },
@@ -1276,6 +1276,14 @@
       "keepRate": 0,
       "avgSharpness": 1,
       "lastSeen": "2026-11-30T11:30:31.097Z",
+      "status": "watch"
+    },
+    "Frame Magazine": {
+      "seen": 3,
+      "kept": 3,
+      "keepRate": 1,
+      "avgSharpness": 7,
+      "lastSeen": "2026-12-15T14:59:59.000Z",
       "status": "watch"
     },
     "Teen Vogue": {
@@ -1684,14 +1692,6 @@
       "keepRate": 0,
       "avgSharpness": 2.5,
       "lastSeen": "2026-11-01T01:07:55.724Z",
-      "status": "watch"
-    },
-    "Frame Magazine": {
-      "seen": 2,
-      "kept": 2,
-      "keepRate": 1,
-      "avgSharpness": 7,
-      "lastSeen": "2026-10-22T00:41:40.638Z",
       "status": "watch"
     },
     "The Statesman": {
@@ -4353,6 +4353,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-15T21:37:25.822Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 7,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-12-15T21:37:17.844Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 5,
+        "done": 5,
+        "failed": 0,
+        "fulltext": 1
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 6,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-15T16:05:17.249Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5539,33 +5566,6 @@
       "requests": 54,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-20T10:00:30.359Z",
-      "agent": "signal",
-      "hypotheses": 3,
-      "clusters": 6,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-20T10:00:19.437Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0,
-        "fulltext": 0
-      },
-      "backfill": {
-        "candidates": 1,
-        "done": 1,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 1,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5595,8 +5595,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-15T16:04:57.992Z",
-    "read": 49,
-    "kept": 23
+    "at": "2026-12-15T21:37:17.844Z",
+    "read": 5,
+    "kept": 1
   }
 }

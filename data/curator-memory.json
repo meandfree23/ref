@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:40:04.112Z",
+  "updatedAt": "2026-12-16T09:50:43.044Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -115,7 +115,7 @@
       "kept": 167,
       "keepRate": 0.98,
       "avgSharpness": 7.9,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "trusted"
     },
     "Little White Lies": {
@@ -307,7 +307,7 @@
       "kept": 29,
       "keepRate": 0.62,
       "avgSharpness": 5.7,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "trusted"
     },
     "Variety": {
@@ -411,7 +411,7 @@
       "kept": 11,
       "keepRate": 0.39,
       "avgSharpness": 4.5,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "Seoul Economic Daily": {
@@ -483,7 +483,7 @@
       "kept": 9,
       "keepRate": 0.41,
       "avgSharpness": 4.4,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "The Hollywood Reporter": {
@@ -555,7 +555,7 @@
       "kept": 7,
       "keepRate": 0.41,
       "avgSharpness": 4.8,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "film-grab.com": {
@@ -644,7 +644,7 @@
       "keepRate": 0,
       "avgSharpness": 1.6,
       "lastSeen": "2026-11-16T02:01:15.984Z",
-      "status": "demoted"
+      "status": "watch"
     },
     "Korean Architecture Global": {
       "seen": 14,
@@ -907,7 +907,7 @@
       "kept": 1,
       "keepRate": 0.14,
       "avgSharpness": 2.3,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "Reuters": {
@@ -915,7 +915,7 @@
       "kept": 0,
       "keepRate": 0,
       "avgSharpness": 1.9,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "The Straits Times": {
@@ -1099,7 +1099,7 @@
       "kept": 0,
       "keepRate": 0,
       "avgSharpness": 2,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "designtwoply.com": {
@@ -2459,7 +2459,7 @@
       "kept": 0,
       "keepRate": 0,
       "avgSharpness": 2,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "WTVB": {
@@ -2467,7 +2467,7 @@
       "kept": 0,
       "keepRate": 0,
       "avgSharpness": 1,
-      "lastSeen": "2026-12-15T16:01:39.090Z",
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "뉴스1": {

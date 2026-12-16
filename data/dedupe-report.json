@@ -1,20 +1,11 @@
 {
-  "runId": "49653039090",
-  "runAt": "2026-12-15T21:37:04.794Z",
+  "runId": "49767954664",
+  "runAt": "2026-12-16T09:51:22.553Z",
   "removedByTab": {
     "updates": 0,
-    "korean-code": 2,
+    "korean-code": 0,
     "cinema": 0
   },
-  "removed": 2,
-  "examples": [
-    {
-      "removed": "korean-code@2026-12-15 https://k-artnow.com/posts.php?co_id=1791266360",
-      "kept": "korean-code@2026-10-07 http://k-artnow.com/posts.php?co_id=1791266360"
-    },
-    {
-      "removed": "korean-code@2026-12-15 https://www.designboom.com/art/childrens-illustrated-worlds-realities-seoul-yeondoo-jung-photographs-interview/",
-      "kept": "updates@2026-10-08 https://www.designboom.com/art/childrens-illustrated-worlds-realities-seoul-yeondoo-jung-photographs-interview/"
-    }
-  ]
+  "removed": 0,
+  "examples": []
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:26:18.558Z",
+  "updatedAt": "2026-12-16T13:30:03.609Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -654,6 +654,14 @@
       "lastSeen": "2026-08-03T14:59:59.000Z",
       "status": "trusted"
     },
+    "Deadline": {
+      "seen": 13,
+      "kept": 8,
+      "keepRate": 0.62,
+      "avgSharpness": 5.8,
+      "lastSeen": "2026-12-15T14:59:59.000Z",
+      "status": "trusted"
+    },
     "architecturaldigest.com": {
       "seen": 13,
       "kept": 11,
@@ -677,14 +685,6 @@
       "avgSharpness": 1.8,
       "lastSeen": "2026-11-12T02:58:29.987Z",
       "status": "watch"
-    },
-    "Deadline": {
-      "seen": 12,
-      "kept": 8,
-      "keepRate": 0.67,
-      "avgSharpness": 6.2,
-      "lastSeen": "2026-12-13T15:56:20.110Z",
-      "status": "trusted"
     },
     "Korean Photography Insight": {
       "seen": 12,
@@ -4353,6 +4353,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-16T13:27:26.479Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-12-16T13:27:12.800Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 1,
+        "done": 1,
+        "failed": 0,
+        "fulltext": 1
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 3,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-16T09:52:22.421Z",
       "agent": "signal",
       "hypotheses": 3,
@@ -5539,33 +5566,6 @@
       "requests": 40,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-21T09:44:55.914Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 6,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-21T09:44:48.228Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0,
-        "fulltext": 0
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 0,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5595,8 +5595,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-16T09:51:51.254Z",
-    "read": 10,
-    "kept": 5
+    "at": "2026-12-16T13:27:12.800Z",
+    "read": 1,
+    "kept": 0
   }
 }

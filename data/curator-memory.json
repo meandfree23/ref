@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:50:43.044Z",
+  "updatedAt": "2026-12-16T09:55:04.679Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -102,6 +102,14 @@
       "lastSeen": "2026-12-15T16:01:13.355Z",
       "status": "trusted"
     },
+    "월간디자인": {
+      "seen": 174,
+      "kept": 170,
+      "keepRate": 0.98,
+      "avgSharpness": 8,
+      "lastSeen": "2026-12-16T09:50:39.831Z",
+      "status": "trusted"
+    },
     "Slant Magazine Film": {
       "seen": 172,
       "kept": 35,
@@ -109,14 +117,6 @@
       "avgSharpness": 3.5,
       "lastSeen": "2026-12-15T16:01:28.842Z",
       "status": "watch"
-    },
-    "월간디자인": {
-      "seen": 171,
-      "kept": 167,
-      "keepRate": 0.98,
-      "avgSharpness": 7.9,
-      "lastSeen": "2026-12-16T09:50:39.831Z",
-      "status": "trusted"
     },
     "Little White Lies": {
       "seen": 136,
@@ -526,6 +526,14 @@
       "lastSeen": "2026-10-01T01:18:25.714Z",
       "status": "watch"
     },
+    "tournews21.com": {
+      "seen": 18,
+      "kept": 1,
+      "keepRate": 0.06,
+      "avgSharpness": 2.2,
+      "lastSeen": "2026-12-15T14:59:59.000Z",
+      "status": "demoted"
+    },
     "itworld.co.kr": {
       "seen": 18,
       "kept": 7,
@@ -565,6 +573,14 @@
       "avgSharpness": 7.3,
       "lastSeen": "2026-11-12T02:57:34.286Z",
       "status": "trusted"
+    },
+    "Screen Daily": {
+      "seen": 16,
+      "kept": 7,
+      "keepRate": 0.44,
+      "avgSharpness": 4.4,
+      "lastSeen": "2026-12-16T09:50:39.831Z",
+      "status": "watch"
     },
     "헤럴드경제": {
       "seen": 16,
@@ -622,14 +638,6 @@
       "lastSeen": "2026-12-11T18:05:45.871Z",
       "status": "demoted"
     },
-    "Screen Daily": {
-      "seen": 15,
-      "kept": 7,
-      "keepRate": 0.47,
-      "avgSharpness": 4.5,
-      "lastSeen": "2026-12-10T10:23:20.188Z",
-      "status": "watch"
-    },
     "ArchDaily": {
       "seen": 14,
       "kept": 0,
@@ -637,14 +645,6 @@
       "avgSharpness": 2.4,
       "lastSeen": "2026-12-03T14:59:59.000Z",
       "status": "demoted"
-    },
-    "tournews21.com": {
-      "seen": 14,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 1.6,
-      "lastSeen": "2026-11-16T02:01:15.984Z",
-      "status": "watch"
     },
     "Korean Architecture Global": {
       "seen": 14,
@@ -1104,9 +1104,9 @@
     },
     "designtwoply.com": {
       "seen": 4,
-      "kept": 3,
-      "keepRate": 0.75,
-      "avgSharpness": 6.3,
+      "kept": 4,
+      "keepRate": 1,
+      "avgSharpness": 7.3,
       "lastSeen": "2026-12-15T14:59:59.000Z",
       "status": "watch"
     },
@@ -1564,6 +1564,14 @@
       "keepRate": 1,
       "avgSharpness": 7.5,
       "lastSeen": "2026-09-08T14:59:59.000Z",
+      "status": "watch"
+    },
+    "AD HOC NEWS": {
+      "seen": 2,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 1.5,
+      "lastSeen": "2026-12-16T09:50:39.831Z",
       "status": "watch"
     },
     "KbizoOm": {
@@ -3526,14 +3534,6 @@
       "lastSeen": "2026-10-04T00:36:49.341Z",
       "status": "watch"
     },
-    "AD HOC NEWS": {
-      "seen": 1,
-      "kept": 0,
-      "keepRate": 0,
-      "avgSharpness": 2,
-      "lastSeen": "2026-10-04T00:36:49.341Z",
-      "status": "watch"
-    },
     "Business Upturn": {
       "seen": 1,
       "kept": 0,
@@ -4352,6 +4352,33 @@
     }
   },
   "pipeline_health_log": [
+    {
+      "at": "2026-12-16T09:52:22.421Z",
+      "agent": "signal",
+      "hypotheses": 3,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 3
+    },
+    {
+      "at": "2026-12-16T09:51:51.254Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 10,
+        "done": 10,
+        "failed": 0,
+        "fulltext": 10
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 13,
+      "failures": 0,
+      "lastError": null
+    },
     {
       "at": "2026-12-15T21:37:25.822Z",
       "agent": "signal",
@@ -5539,33 +5566,6 @@
       "requests": 0,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-21T03:17:40.381Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 7,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-21T03:17:32.266Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 45,
-        "done": 45,
-        "failed": 0,
-        "fulltext": 39
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 54,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5595,8 +5595,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-15T21:37:17.844Z",
-    "read": 5,
-    "kept": 1
+    "at": "2026-12-16T09:51:51.254Z",
+    "read": 10,
+    "kept": 5
   }
 }

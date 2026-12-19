@@ -2,241 +2,6 @@
   "version": 1,
   "events": [
     {
-      "id": "recovery-1793087170879",
-      "startedAt": "2026-10-27T07:46:10.879Z",
-      "today": "2026-10-27",
-      "status": "verified",
-      "knownIncident": null,
-      "restored": false,
-      "steps": [
-        {
-          "id": "bookmark-history",
-          "ok": true,
-          "status": 0,
-          "elapsedMs": 80162,
-          "outputFingerprint": null,
-          "outputTail": ""
-        },
-        {
-          "id": "daily-update",
-          "ok": true,
-          "status": 0,
-          "elapsedMs": 981,
-          "outputFingerprint": null,
-          "outputTail": ""
-        },
-        {
-          "id": "export",
-          "ok": true,
-          "status": 0,
-          "elapsedMs": 737,
-          "outputFingerprint": null,
-          "outputTail": ""
-        },
-        {
-          "id": "verify",
-          "ok": true,
-          "status": 0,
-          "elapsedMs": 2620,
-          "outputFingerprint": null,
-          "outputTail": ""
-        }
-      ],
-      "finishedAt": "2026-10-27T07:47:36.075Z",
-      "archiveDebt": {
-        "updates": {
-          "underfilledCount": 8,
-          "dates": [
-            {
-              "date": "2026-09-13",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-11",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-09",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-08",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-09-06",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-09-01",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-23",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-07-03",
-              "count": 14,
-              "missing": 1
-            }
-          ]
-        },
-        "koreanCode": {
-          "underfilledCount": 12,
-          "dates": [
-            {
-              "date": "2026-09-14",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-13",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-09-10",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-06",
-              "count": 8,
-              "missing": 7
-            },
-            {
-              "date": "2026-09-03",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-30",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-26",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-08-25",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-08-24",
-              "count": 11,
-              "missing": 4
-            },
-            {
-              "date": "2026-08-23",
-              "count": 12,
-              "missing": 3
-            },
-            {
-              "date": "2026-08-22",
-              "count": 10,
-              "missing": 5
-            },
-            {
-              "date": "2026-08-15",
-              "count": 14,
-              "missing": 1
-            }
-          ]
-        },
-        "cinema": {
-          "underfilledCount": 15,
-          "dates": [
-            {
-              "date": "2026-09-11",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-10",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-09",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-09-07",
-              "count": 8,
-              "missing": 7
-            },
-            {
-              "date": "2026-09-06",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-09-03",
-              "count": 8,
-              "missing": 7
-            },
-            {
-              "date": "2026-08-28",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-27",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-26",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-20",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-18",
-              "count": 13,
-              "missing": 2
-            },
-            {
-              "date": "2026-08-14",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-12",
-              "count": 14,
-              "missing": 1
-            },
-            {
-              "date": "2026-08-09",
-              "count": 12,
-              "missing": 3
-            },
-            {
-              "date": "2026-08-08",
-              "count": 13,
-              "missing": 2
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "recovery-1793150257212",
       "startedAt": "2026-10-28T01:17:37.212Z",
       "today": "2026-10-28",
@@ -24464,6 +24229,256 @@
               "count": 14,
               "missing": 1
             },
+            {
+              "date": "2026-11-25",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-17",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-14",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-13",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-09-10",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-06",
+              "count": 8,
+              "missing": 7
+            },
+            {
+              "date": "2026-09-03",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-30",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-26",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-08-25",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-08-24",
+              "count": 11,
+              "missing": 4
+            },
+            {
+              "date": "2026-08-23",
+              "count": 12,
+              "missing": 3
+            },
+            {
+              "date": "2026-08-22",
+              "count": 10,
+              "missing": 5
+            },
+            {
+              "date": "2026-08-15",
+              "count": 14,
+              "missing": 1
+            }
+          ]
+        },
+        "cinema": {
+          "underfilledCount": 15,
+          "dates": [
+            {
+              "date": "2026-09-11",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-10",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-09",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-09-07",
+              "count": 8,
+              "missing": 7
+            },
+            {
+              "date": "2026-09-06",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-03",
+              "count": 8,
+              "missing": 7
+            },
+            {
+              "date": "2026-08-28",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-27",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-26",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-20",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-18",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-08-14",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-12",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-09",
+              "count": 12,
+              "missing": 3
+            },
+            {
+              "date": "2026-08-08",
+              "count": 13,
+              "missing": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recovery-1797642861163",
+      "startedAt": "2026-12-19T01:14:21.163Z",
+      "today": "2026-12-19",
+      "status": "verified",
+      "knownIncident": null,
+      "restored": false,
+      "steps": [
+        {
+          "id": "bookmark-history",
+          "ok": true,
+          "status": 0,
+          "elapsedMs": 170552,
+          "outputFingerprint": null,
+          "outputTail": ""
+        },
+        {
+          "id": "daily-update",
+          "ok": true,
+          "status": 0,
+          "elapsedMs": 88922,
+          "outputFingerprint": null,
+          "outputTail": ""
+        },
+        {
+          "id": "export",
+          "ok": true,
+          "status": 0,
+          "elapsedMs": 1745,
+          "outputFingerprint": null,
+          "outputTail": ""
+        },
+        {
+          "id": "verify",
+          "ok": true,
+          "status": 0,
+          "elapsedMs": 5545,
+          "outputFingerprint": null,
+          "outputTail": ""
+        }
+      ],
+      "finishedAt": "2026-12-19T01:18:48.628Z",
+      "archiveDebt": {
+        "updates": {
+          "underfilledCount": 9,
+          "dates": [
+            {
+              "date": "2026-09-13",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-11",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-09",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-09-08",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-09-06",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-09-01",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-26",
+              "count": 14,
+              "missing": 1
+            },
+            {
+              "date": "2026-08-23",
+              "count": 13,
+              "missing": 2
+            },
+            {
+              "date": "2026-07-03",
+              "count": 14,
+              "missing": 1
+            }
+          ]
+        },
+        "koreanCode": {
+          "underfilledCount": 14,
+          "dates": [
             {
               "date": "2026-11-25",
               "count": 14,

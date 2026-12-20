@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:01:26.917Z",
+  "updatedAt": "2026-12-20T08:04:03.741Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -4449,6 +4449,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-20T08:01:50.723Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-12-20T08:01:41.730Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0,
+        "fulltext": 0
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 0,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-20T00:58:28.121Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5635,33 +5662,6 @@
       "requests": 52,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-11-25T11:12:57.402Z",
-      "agent": "signal",
-      "hypotheses": 4,
-      "clusters": 8,
-      "readings": 180,
-      "requests": 1
-    },
-    {
-      "at": "2026-11-25T11:12:48.545Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0,
-        "fulltext": 0
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 0,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5691,8 +5691,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-20T00:58:14.345Z",
-    "read": 45,
-    "kept": 25
+    "at": "2026-12-20T08:01:41.730Z",
+    "read": 0,
+    "kept": 0
   }
 }

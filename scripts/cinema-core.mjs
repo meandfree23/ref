@@ -1,3 +1,4 @@
+import { NOT_AN_IMAGE } from "./image-guard.mjs";
 import fs from "node:fs";
 import { isBlockedItem } from "./source-policy.mjs";
 import path from "node:path";
@@ -79,7 +80,7 @@ function getFirstImageUrl(block) {
     block.match(/<img[^>]+src=["']([^"']+)["']/i),
   ];
   for (const candidate of candidates) {
-    if (candidate?.[1]) return decodeEntities(candidate[1]);
+    if (candidate?.[1] && !NOT_AN_IMAGE.test(decodeEntities(candidate[1]))) return decodeEntities(candidate[1]);
   }
   return "";
 }

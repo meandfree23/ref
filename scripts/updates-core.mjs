@@ -1,3 +1,4 @@
+import { NOT_AN_IMAGE } from "./image-guard.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { selectBalancedReferences } from "./reference-lenses.mjs";
@@ -235,7 +236,7 @@ function getFirstImageUrl(block) {
   ];
 
   for (const candidate of candidates) {
-    if (candidate?.[1]) return decodeEntities(candidate[1]);
+    if (candidate?.[1] && !NOT_AN_IMAGE.test(decodeEntities(candidate[1]))) return decodeEntities(candidate[1]);
   }
   return "";
 }
@@ -352,7 +353,8 @@ function parseWordPressPosts(posts, source, jsonUrl) {
       const url = post?.link || post?.guid?.rendered || "";
       const date = normalizeDate(post?.date_gmt ? `${post.date_gmt}Z` : post?.date);
       const summary = stripHtml(post?.excerpt?.rendered || post?.content?.rendered || "").slice(0, 280);
-      const image = getWpFeaturedImage(post);
+      const featured = getWpFeaturedImage(post);
+      const image = NOT_AN_IMAGE.test(featured) ? "" : featured;
       return { title, url, date, summary, image };
     })
     .filter((item) => item.title && item.url)

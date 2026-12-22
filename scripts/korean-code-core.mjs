@@ -1,3 +1,4 @@
+import { NOT_AN_IMAGE } from "./image-guard.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import googleNewsUrlDecoder from "google-news-url-decoder";
@@ -161,7 +162,7 @@ function getFirstImageUrl(block) {
   ];
 
   for (const candidate of candidates) {
-    if (candidate?.[1]) return decodeEntities(candidate[1]);
+    if (candidate?.[1] && !NOT_AN_IMAGE.test(decodeEntities(candidate[1]))) return decodeEntities(candidate[1]);
   }
   return "";
 }
@@ -182,7 +183,7 @@ function isGoogleNewsUrl(url) {
 }
 
 function isUsableArticleImage(image = "") {
-  if (!image) return false;
+  if (!image || NOT_AN_IMAGE.test(image)) return false;
   try {
     const parsed = new URL(image);
     const path = parsed.pathname.toLowerCase();

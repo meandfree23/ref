@@ -21,7 +21,7 @@ export const tabArchives = [
   { tab: "updates", role: "updates", file: "data/archives/update-archive.json", pattern: /^(latest )?updates\b/i },
   { tab: "korean-code", role: "korean-code", file: "data/archives/korean-code-archive.json", pattern: /korean code/i },
   { tab: "cinema", role: "cinema", file: "data/archives/cinema-archive.json", pattern: /cinema/i },
-  { tab: "history", role: "history", file: "data/bookmark-history-index.json", pattern: /bookmark history/i },
+  { tab: "history", role: "history", file: "data/bookmark-history", pattern: /bookmark history/i },
 ];
 
 function readJson(file) {

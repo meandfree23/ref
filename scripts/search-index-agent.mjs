@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { embedTexts, embeddingDimensions, embeddingModel, hasGeminiKey } from "./llm-core.mjs";
 import { legacyCategory, tabs } from "./insight-taxonomy.mjs";
+import { readBookmarkHistoryIndex } from "./bookmark-history-core.mjs";
 
 const args = Object.fromEntries(process.argv.slice(2).map((arg) => {
   const [key, value = "true"] = arg.replace(/^--/, "").split("=");
@@ -70,7 +71,7 @@ function historyDocs() {
   const docs = [];
   const seen = new Set();
   const bookmarks = JSON.parse(fs.readFileSync(path.resolve("data/bookmarks.json"), "utf8")).items || [];
-  const history = JSON.parse(fs.readFileSync(path.resolve("data/bookmark-history-index.json"), "utf8")).items || [];
+  const history = readBookmarkHistoryIndex().items;
   for (const item of [...bookmarks, ...history]) {
     if (!item.url || seen.has(item.url)) continue;
     seen.add(item.url);

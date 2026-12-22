@@ -3,7 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { canonicalCurationUrl } from "./curation-policy.mjs";
 
-export const bookmarkHistoryPath = path.resolve("data/bookmark-history-index.json");
+// Stored as a manifest plus item shards: one file would cross GitHub's 100 MiB
+// per-file limit. Items are assigned by URL hash, so shards stay evenly sized.
+export const bookmarkHistoryPath = path.resolve("data/bookmark-history");
+export const legacyBookmarkHistoryPath = path.resolve("data/bookmark-history-index.json");
+const manifestName = "manifest.json";
+const nextPath = `${bookmarkHistoryPath}.tmp`;
+const previousPath = `${bookmarkHistoryPath}.old`;
+const shardNames = Array.from({ length: 16 }, (_, index) => `items-${index.toString(16)}.json`);
 
 function emptyIndex() {
   return { version: 1, generatedAt: null, sourceCount: 0, itemCount: 0, sources: {}, items: [] };
@@ -18,14 +25,31 @@ export function historyId(url) {
   return `history-${crypto.createHash("sha1").update(url).digest("hex").slice(0, 20)}`;
 }
 
+function compareHistoryItems(a, b) {
+  return String(b.modifiedAt || b.publishedAt || "").localeCompare(String(a.modifiedAt || a.publishedAt || "")) || a.url.localeCompare(b.url);
+}
+
+function readJson(file) {
+  return JSON.parse(fs.readFileSync(file, "utf8"));
+}
+
+// The previous directory is only used when a write was interrupted mid-swap.
+function storedDirectory() {
+  return [bookmarkHistoryPath, previousPath].find((directory) => fs.existsSync(directory)) || null;
+}
+
+// Unreadable data throws on purpose: returning an empty index here would let the
+// next write replace the whole history with nothing.
 export function readBookmarkHistoryIndex() {
-  if (!fs.existsSync(bookmarkHistoryPath)) return emptyIndex();
-  try {
-    const parsed = JSON.parse(fs.readFileSync(bookmarkHistoryPath, "utf8"));
-    return { ...emptyIndex(), ...parsed, sources: parsed.sources || {}, items: Array.isArray(parsed.items) ? parsed.items : [] };
-  } catch {
-    return emptyIndex();
+  const directory = storedDirectory();
+  if (!directory) {
+    if (!fs.existsSync(legacyBookmarkHistoryPath)) return emptyIndex();
+    const legacy = readJson(legacyBookmarkHistoryPath);
+    return { ...emptyIndex(), ...legacy, sources: legacy.sources || {}, items: Array.isArray(legacy.items) ? legacy.items : [] };
   }
+  const { shards, ...meta } = readJson(path.join(directory, manifestName));
+  const items = shards.flatMap((name) => readJson(path.join(directory, name))).sort(compareHistoryItems);
+  return { ...emptyIndex(), ...meta, sources: meta.sources || {}, items };
 }
 
 export function writeBookmarkHistoryIndex(index) {
@@ -33,7 +57,7 @@ export function writeBookmarkHistoryIndex(index) {
     .map((item) => ({ ...item, url: normalizeHistoryUrl(item.url) }))
     .filter((item) => item.url)
     .map((item) => [item.url, item])).values())
-    .sort((a, b) => String(b.modifiedAt || b.publishedAt || "").localeCompare(String(a.modifiedAt || a.publishedAt || "")) || a.url.localeCompare(b.url));
+    .sort(compareHistoryItems);
   const payload = {
     version: 1,
     generatedAt: new Date().toISOString(),
@@ -42,27 +66,38 @@ export function writeBookmarkHistoryIndex(index) {
     sources: index.sources || {},
     items,
   };
-  writeCompactIndex(payload);
+  writeShards(payload);
   return payload;
 }
 
-function writeCompactIndex(payload) {
-  const temporaryPath = `${bookmarkHistoryPath}.tmp`;
-  fs.writeFileSync(temporaryPath, `${JSON.stringify(payload)}\n`);
-  fs.renameSync(temporaryPath, bookmarkHistoryPath);
+// Build a complete copy beside the live one, then swap, so an interrupted run
+// (the indexer has a timeout) never leaves a mix of old and new shards.
+function writeShards({ items, ...meta }) {
+  const buckets = new Map(shardNames.map((name) => [name, []]));
+  for (const item of items) {
+    const digit = crypto.createHash("sha1").update(String(item.url)).digest("hex")[0];
+    buckets.get(`items-${digit}.json`).push(item);
+  }
+  if (!fs.existsSync(bookmarkHistoryPath) && fs.existsSync(previousPath)) fs.renameSync(previousPath, bookmarkHistoryPath);
+  fs.rmSync(nextPath, { recursive: true, force: true });
+  fs.mkdirSync(nextPath, { recursive: true });
+  for (const [name, bucket] of buckets) {
+    fs.writeFileSync(path.join(nextPath, name), `${JSON.stringify(bucket)}\n`);
+  }
+  fs.writeFileSync(path.join(nextPath, manifestName), `${JSON.stringify({ ...meta, shards: shardNames })}\n`);
+  fs.rmSync(previousPath, { recursive: true, force: true });
+  if (fs.existsSync(bookmarkHistoryPath)) fs.renameSync(bookmarkHistoryPath, previousPath);
+  fs.renameSync(nextPath, bookmarkHistoryPath);
+  fs.rmSync(previousPath, { recursive: true, force: true });
+  fs.rmSync(legacyBookmarkHistoryPath, { force: true });
 }
 
-// Migrate the checked-in pretty-printed index even when collection does not
-// call the writer. Do not normalize, reorder, deduplicate or change metadata.
-export function compactLegacyBookmarkHistoryIndex() {
-  const fd = fs.openSync(bookmarkHistoryPath, "r");
-  const prefix = Buffer.alloc(2);
-  try {
-    fs.readSync(fd, prefix);
-  } finally {
-    fs.closeSync(fd);
+// Split a checked-in single-file index. Do not normalize, deduplicate or change metadata.
+export function migrateLegacyBookmarkHistoryIndex() {
+  if (!fs.existsSync(legacyBookmarkHistoryPath)) return false;
+  if (storedDirectory()) {
+    throw new Error("Both the single-file and the split bookmark history exist. Keep the newer one and remove the other.");
   }
-  if (prefix[0] !== 0x7b || prefix[1] !== 0x0a) return false;
-  writeCompactIndex(JSON.parse(fs.readFileSync(bookmarkHistoryPath, "utf8")));
+  writeShards(readBookmarkHistoryIndex());
   return true;
 }

@@ -2,6 +2,8 @@ node_modules/
 .vercel/
 .env.local
 data/.recovery-snapshot/
+data/bookmark-history.tmp/
+data/bookmark-history.old/
 *.log
 data/instagram-saved.json
 data/search/instagram.*

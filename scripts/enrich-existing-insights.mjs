@@ -39,6 +39,6 @@ for (const [file, role] of archiveFiles) {
 const history = readBookmarkHistoryIndex();
 history.items = history.items.map((item) => enrichWithContentInsight(item, { role: "history" }));
 const savedHistory = writeBookmarkHistoryIndex(history);
-report["data/bookmark-history-index.json"] = savedHistory.itemCount;
+report["data/bookmark-history"] = savedHistory.itemCount;
 
 console.log(JSON.stringify({ ok: true, engine: "role-aware-rules", report }, null, 2));

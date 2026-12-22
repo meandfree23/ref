@@ -79,8 +79,8 @@ jobs:
       - name: Re-check duplicates after backfill
         run: node scripts/dedupe-archives.mjs
 
-      - name: Compact and check bookmark history before first commit
-        run: node scripts/guard-bookmark-history-size.mjs --compact
+      - name: Split (if needed) and check bookmark history before first commit
+        run: node scripts/guard-bookmark-history-size.mjs --migrate
 
       - name: Commit collected references first
         run: |

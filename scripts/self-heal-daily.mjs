@@ -14,7 +14,7 @@ const protectedFiles = [
   "data/archives/update-archive.json",
   "data/archives/korean-code-archive.json",
   "data/archives/cinema-archive.json",
-  "data/bookmark-history-index.json",
+  "data/bookmark-history",
 ];
 
 function run(id, command, args = [], options = {}) {
@@ -42,7 +42,7 @@ function snapshot() {
     if (!fs.existsSync(source)) continue;
     const destination = path.join(snapshotDirectory, file);
     fs.mkdirSync(path.dirname(destination), { recursive: true });
-    fs.copyFileSync(source, destination);
+    fs.cpSync(source, destination, { recursive: true });
   }
 }
 
@@ -52,7 +52,8 @@ function restore(files = protectedFiles) {
     if (!fs.existsSync(source)) continue;
     const destination = path.resolve(file);
     fs.mkdirSync(path.dirname(destination), { recursive: true });
-    fs.copyFileSync(source, destination);
+    fs.rmSync(destination, { recursive: true, force: true });
+    fs.cpSync(source, destination, { recursive: true });
   }
 }
 
@@ -155,7 +156,7 @@ const history = run("bookmark-history", "npm", [
 report.steps.push(history);
 const historyFallback = !history.ok
   && classify(history.output) === "daily-timeout"
-  && fs.existsSync(path.resolve("data/bookmark-history-index.json"));
+  && fs.existsSync(path.resolve("data/bookmark-history/manifest.json"));
 if (historyFallback) {
   report.steps.push({
     id: "bookmark-history-timeout-fallback",

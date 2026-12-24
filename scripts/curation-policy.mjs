@@ -1,3 +1,4 @@
+import { isExcludedSourceUrl } from "./source-link-policy.mjs";
 import { identityKeySet, referenceIdentityKeys } from "./reference-identity.mjs";
 
 const titleStopWords = new Set([
@@ -82,6 +83,7 @@ export function selectNovelItems(candidates = [], archivedItems = [], limit = 15
 
   const collect = (allowedPerSource) => {
     for (const item of candidates) {
+      if (isExcludedSourceUrl(item?.url)) continue;
       const keys = itemKeys(item);
       const titleKey = curationTitleKey(item);
       if (!keys.length || keys.some((key) => archivedUrls.has(key) || selectedUrls.has(key))) continue;

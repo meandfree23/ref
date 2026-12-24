@@ -1,6 +1,7 @@
 import { NOT_AN_IMAGE } from "./image-guard.mjs";
 import fs from "node:fs";
 import { isBlockedItem } from "./source-policy.mjs";
+import { isRejectedCinemaItem } from "./source-link-policy.mjs";
 import path from "node:path";
 import { enrichWithContentInsight } from "./content-insight-core.mjs";
 import {
@@ -189,6 +190,7 @@ function scoreItem(item) {
 }
 
 function isEditorialCinema(item) {
+  if (isRejectedCinemaItem(item)) return false;
   const text = `${item.title} ${item.summary} ${item.url}`;
   return !lowSignalPatterns.some((pattern) => pattern.test(text));
 }

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T02:40:02.575Z",
+  "generatedAt": "2026-12-24T08:59:02.698Z",
   "model": "gemini-embedding-001",
   "dimensions": 256,
   "shards": [
     {
       "name": "archive-2026-12",
-      "count": 1077,
-      "vectorised": 1077
+      "count": 1080,
+      "vectorised": 1080
     },
     {
       "name": "archive-2026-11",
@@ -20,13 +20,13 @@
     },
     {
       "name": "archive-2026-09",
-      "count": 1310,
-      "vectorised": 706
+      "count": 1334,
+      "vectorised": 695
     },
     {
       "name": "archive-2026-08",
-      "count": 1361,
-      "vectorised": 157
+      "count": 1378,
+      "vectorised": 156
     },
     {
       "name": "archive-2026-07",
@@ -40,7 +40,7 @@
     },
     {
       "name": "history",
-      "count": 70045,
+      "count": 70311,
       "vectorised": 0
     }
   ]

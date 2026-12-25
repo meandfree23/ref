@@ -2,6 +2,9 @@ import { archiveCinemaUpdates, archiveKoreanCodeUpdates, archiveUpdates, readCin
 import { getLatestCinemaUpdates } from "./cinema-core.mjs";
 import { getLatestKoreanCodeUpdates } from "./korean-code-core.mjs";
 import { getLatestUpdates } from "./updates-core.mjs";
+import { starts } from "./history-coverage.mjs";
+import { curationTitleKey } from "./curation-policy.mjs";
+import { isExcludedSourceUrl, isRejectedCinemaItem } from "./source-link-policy.mjs";
 import { identityKeySet, referenceIdentityKeys } from "./reference-identity.mjs";
 import { dailyResearchItemTarget, kstDateKeyToIso, todayKstKey } from "./research-policy.mjs";
 
@@ -84,6 +87,7 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
   // same original title included), so a backfill can never create duplicates.
   const allTabs = await Promise.all([readUpdateArchive(), readKoreanCodeArchive(), readCinemaArchive()]);
   const usedUrls = identityKeySet(allTabs.flatMap((archive) => archive.items || []));
+  const titles = new Set(before.items.map(curationTitleKey).filter(Boolean));
   let cursor = 0;
   let archivedTotal = 0;
   for (const { date, missing } of underfilled) {
@@ -93,8 +97,14 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
       cursor += 1;
       const candidateKeys = candidate?.url ? referenceIdentityKeys(candidate) : [];
       if (!candidateKeys.length || candidateKeys.some((key) => usedUrls.has(key))) continue;
+      const title = curationTitleKey(candidate);
+      if ((title && titles.has(title)) || !candidate.titleKo?.trim() || !candidate.summaryKo?.trim()
+        || isExcludedSourceUrl(candidate.url) || (name === "cinema" && isRejectedCinemaItem(candidate))) continue;
+      if (title) titles.add(title);
       candidateKeys.forEach((key) => usedUrls.add(key));
-      items.push(candidate);
+      items.push(date < todayKstKey()
+        ? { ...candidate, backfilledAt: new Date().toISOString(), backfillFor: date }
+        : candidate);
     }
     if (!items.length) continue;
     archivedTotal += items.length;
@@ -146,7 +156,7 @@ const koreanBefore = await readKoreanCodeArchive();
 const cinemaBefore = await readCinemaArchive();
 const fallbackStart = todayKstKey();
 
-const startKey = process.env.BACKFILL_START_DATE
+const startKey = process.env.FULL_HISTORY === "1" ? starts["korean-code"] : process.env.BACKFILL_START_DATE
   || [firstDate(koreanBefore, fallbackStart), firstDate(cinemaBefore, fallbackStart)].sort()[0]
   || fallbackStart;
 
@@ -160,7 +170,7 @@ if (selectedTabs.has("updates")) {
       excludeItems,
     }),
     archiveItems: archiveUpdates,
-    startKey: process.env.BACKFILL_UPDATES_START_DATE || firstDate(updatesBefore, startKey),
+    startKey: process.env.FULL_HISTORY === "1" ? starts.updates : process.env.BACKFILL_UPDATES_START_DATE || firstDate(updatesBefore, startKey),
     target,
   }));
 }

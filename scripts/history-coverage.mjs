@@ -67,6 +67,8 @@ function run(){
     for(const g of gaps(items,starts[t],today))report.remaining.push({tab:t,...g})
     if(process.argv.includes('--exported')){
       const published=read('public/data/'+t+'-all.json').items
+      const repaired=new Set(items.filter(i=>i.backfilledAt).map(i=>i.url))
+      if(published.some(i=>repaired.has(i.u)&&(!i.sum?.trim()||!i.t?.trim())))throw Error('Empty backfill: '+t)
       const expected=new Set(items.map(i=>day(i)+' '+i.url))
       if(expected.size!==published.length||published.some(i=>!expected.delete(i.day+' '+i.u))){
         throw Error('Export differs from archive: '+t)

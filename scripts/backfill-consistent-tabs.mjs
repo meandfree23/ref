@@ -97,6 +97,10 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
       cursor += 1;
       const candidateKeys = candidate?.url ? referenceIdentityKeys(candidate) : [];
       if (!candidateKeys.length || candidateKeys.some((key) => usedUrls.has(key))) continue;
+      if (process.env.FULL_HISTORY === "1" && (
+        /이 글은 .*영역에서|원문 제목의 구체적 대상|에서 스크랩한 .*관련 기사/.test(candidate.summaryKo)
+        || candidate.titleKo === candidate.summaryKo || (candidate.summaryKo || "").trim().length < 35
+      )) continue;
       const title = curationTitleKey(candidate);
       if ((title && titles.has(title)) || !candidate.titleKo?.trim() || !candidate.summaryKo?.trim()
         || isExcludedSourceUrl(candidate.url) || (name === "cinema" && isRejectedCinemaItem(candidate))) continue;

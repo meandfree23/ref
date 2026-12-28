@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T02:06:51.658Z",
+  "updatedAt": "2026-12-28T02:12:03.786Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -39,11 +39,11 @@
   },
   "source_quality": {
     "No Film School": {
-      "seen": 626,
-      "kept": 359,
+      "seen": 627,
+      "kept": 360,
       "keepRate": 0.57,
       "avgSharpness": 5.6,
-      "lastSeen": "2026-12-27T22:25:04.037Z",
+      "lastSeen": "2026-12-28T14:59:59.000Z",
       "status": "watch"
     },
     "Dezeen": {
@@ -103,11 +103,11 @@
       "status": "trusted"
     },
     "월간디자인": {
-      "seen": 197,
-      "kept": 189,
+      "seen": 200,
+      "kept": 192,
       "keepRate": 0.96,
       "avgSharpness": 7.9,
-      "lastSeen": "2026-12-28T02:06:41.474Z",
+      "lastSeen": "2026-12-28T14:59:59.000Z",
       "status": "trusted"
     },
     "Slant Magazine Film": {
@@ -150,6 +150,14 @@
       "lastSeen": "2026-12-24T22:09:59.277Z",
       "status": "trusted"
     },
+    "The Korea Times": {
+      "seen": 124,
+      "kept": 31,
+      "keepRate": 0.25,
+      "avgSharpness": 3.5,
+      "lastSeen": "2026-12-28T02:06:41.474Z",
+      "status": "watch"
+    },
     "It's Nice That": {
       "seen": 122,
       "kept": 97,
@@ -157,14 +165,6 @@
       "avgSharpness": 6.7,
       "lastSeen": "2026-12-21T01:15:08.280Z",
       "status": "trusted"
-    },
-    "The Korea Times": {
-      "seen": 122,
-      "kept": 29,
-      "keepRate": 0.24,
-      "avgSharpness": 3.4,
-      "lastSeen": "2026-12-28T02:06:41.474Z",
-      "status": "watch"
     },
     "Film Comment": {
       "seen": 116,
@@ -455,11 +455,11 @@
       "status": "trusted"
     },
     "매일경제": {
-      "seen": 24,
-      "kept": 6,
-      "keepRate": 0.25,
-      "avgSharpness": 3.5,
-      "lastSeen": "2026-12-22T03:20:31.089Z",
+      "seen": 25,
+      "kept": 7,
+      "keepRate": 0.28,
+      "avgSharpness": 3.6,
+      "lastSeen": "2026-12-28T02:06:41.474Z",
       "status": "watch"
     },
     "nowness.com": {
@@ -477,6 +477,14 @@
       "avgSharpness": 5.7,
       "lastSeen": "2026-12-11T18:05:12.780Z",
       "status": "trusted"
+    },
+    "아시아경제": {
+      "seen": 23,
+      "kept": 9,
+      "keepRate": 0.39,
+      "avgSharpness": 4.3,
+      "lastSeen": "2026-12-28T02:06:41.474Z",
+      "status": "watch"
     },
     "The Hollywood Reporter": {
       "seen": 23,
@@ -509,14 +517,6 @@
       "avgSharpness": 2,
       "lastSeen": "2026-12-18T08:08:55.828Z",
       "status": "demoted"
-    },
-    "아시아경제": {
-      "seen": 22,
-      "kept": 9,
-      "keepRate": 0.41,
-      "avgSharpness": 4.4,
-      "lastSeen": "2026-12-16T09:50:39.831Z",
-      "status": "watch"
     },
     "cjnews.cj.net": {
       "seen": 22,
@@ -1374,6 +1374,14 @@
       "lastSeen": "2026-11-30T11:30:31.097Z",
       "status": "watch"
     },
+    "AsiaOne.com": {
+      "seen": 3,
+      "kept": 2,
+      "keepRate": 0.67,
+      "avgSharpness": 5,
+      "lastSeen": "2026-12-28T02:06:41.474Z",
+      "status": "watch"
+    },
     "Taiwan News": {
       "seen": 3,
       "kept": 0,
@@ -1780,14 +1788,6 @@
       "keepRate": 0,
       "avgSharpness": 2,
       "lastSeen": "2026-11-24T05:59:47.280Z",
-      "status": "watch"
-    },
-    "AsiaOne.com": {
-      "seen": 2,
-      "kept": 1,
-      "keepRate": 0.5,
-      "avgSharpness": 4,
-      "lastSeen": "2026-11-22T14:59:59.000Z",
       "status": "watch"
     },
     "Fierce Pharma": {
@@ -2700,6 +2700,14 @@
       "keepRate": 1,
       "avgSharpness": 7,
       "lastSeen": "2026-06-28T14:59:59.000Z",
+      "status": "watch"
+    },
+    "비슬라": {
+      "seen": 1,
+      "kept": 0,
+      "keepRate": 0,
+      "avgSharpness": 3,
+      "lastSeen": "2026-12-28T14:59:59.000Z",
       "status": "watch"
     },
     "Economy.ac": {
@@ -4625,6 +4633,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-28T02:09:25.324Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-12-28T02:09:17.399Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 10,
+        "done": 10,
+        "failed": 0,
+        "fulltext": 9
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 12,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-27T22:27:16.612Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5811,33 +5846,6 @@
       "requests": 0,
       "failures": 0,
       "lastError": null
-    },
-    {
-      "at": "2026-12-08T07:43:10.896Z",
-      "agent": "signal",
-      "hypotheses": 3,
-      "clusters": 6,
-      "readings": 180,
-      "requests": 3
-    },
-    {
-      "at": "2026-12-08T07:42:44.917Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 45,
-        "done": 45,
-        "failed": 0,
-        "fulltext": 39
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 54,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5867,8 +5875,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-27T22:27:07.141Z",
-    "read": 36,
-    "kept": 14
+    "at": "2026-12-28T02:09:17.399Z",
+    "read": 10,
+    "kept": 8
   }
 }

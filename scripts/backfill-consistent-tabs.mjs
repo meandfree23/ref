@@ -83,8 +83,14 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
   const latest = await fetchItems({
     limit: Math.max(target, totalMissing),
     excludeItems: before.items || [],
+  }).catch(error => {
+    if (name !== "koreanCode" || process.env.FULL_HISTORY !== "1") throw error;
+    console.warn("::warning::Korean Code primary backfill unavailable; reserve will run.");
+    return {items: []};
   });
   const candidates = latest.items || [];
+  const rejected = {};
+  const reject = reason => { rejected[reason] = (rejected[reason] || 0) + 1; };
   // Everything already published in ANY tab is off limits (URL variants and
   // same original title included), so a backfill can never create duplicates.
   const allTabs = await Promise.all([readUpdateArchive(), readKoreanCodeArchive(), readCinemaArchive()]);
@@ -98,14 +104,17 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
       const candidate = candidates[cursor];
       cursor += 1;
       const candidateKeys = candidate?.url ? referenceIdentityKeys(candidate) : [];
-      if (!candidateKeys.length || candidateKeys.some((key) => usedUrls.has(key))) continue;
+      if (!candidateKeys.length || candidateKeys.some((key) => usedUrls.has(key))) { reject("duplicateOrMissingUrl"); continue; }
       if (process.env.FULL_HISTORY === "1" && (
         /이 글은 .*영역에서|원문 제목의 구체적 대상|에서 스크랩한 .*관련 기사/.test(candidate.summaryKo)
         || normalizedText(candidate.titleKo) === normalizedText(candidate.summaryKo) || (candidate.summaryKo || "").trim().length < 35
-      )) continue;
+      )) { reject("summaryQuality"); continue; }
       const title = curationTitleKey(candidate);
-      if ((title && titles.has(title)) || !candidate.titleKo?.trim() || !candidate.summaryKo?.trim()
-        || isExcludedSourceUrl(candidate.url) || (name === "cinema" && isRejectedCinemaItem(candidate))) continue;
+      if (title && titles.has(title)) { reject("duplicateTitle"); continue; }
+      if (!candidate.titleKo?.trim() || !candidate.summaryKo?.trim()) { reject("missingText"); continue; }
+      if (isExcludedSourceUrl(candidate.url) || (name === "cinema" && isRejectedCinemaItem(candidate))) {
+        reject("sourcePolicy"); continue;
+      }
       if (title) titles.add(title);
       candidateKeys.forEach((key) => usedUrls.add(key));
       items.push(date < todayKstKey()
@@ -145,7 +154,8 @@ async function fillMissingDates({ name, readArchive, fetchItems, archiveItems, s
     requestedItems: totalMissing,
     filledDates,
     remaining,
-    fetchedItems: latest.items.length,
+    fetchedItems: candidates.length,
+    rejected,
     archivedTotal,
     archiveBefore: { items: before.itemCount, dates: before.dateCount },
     archiveAfter: { items: after.itemCount, dates: after.dateCount, dateKeys: after.dates },

@@ -58,7 +58,7 @@ jobs:
         run: node scripts/dedupe-archives.mjs
 
       - name: Check recovery fixtures
-        run: node --test scripts/history-coverage.test.mjs
+        run: node --test scripts/history-coverage.test.mjs scripts/korean-reserve.test.mjs
 
       - name: Restore originals and fill missing dates across all archives
         timeout-minutes: 25
@@ -83,6 +83,23 @@ jobs:
 
       - name: Re-check duplicates after backfill
         run: node scripts/dedupe-archives.mjs
+
+      - name: Recover Korean Code from independent Korean editorial sources
+        timeout-minutes: 6
+        run: |
+          # Keep the verified primary collection intact if a reserve article fails.
+          BASE="$RUNNER_TEMP/pre-reserve"
+          mkdir -p "$BASE/data"
+          cp -r data/archives "$BASE/data/"
+          node scripts/korean-reserve.mjs
+          node scripts/dedupe-archives.mjs
+          if ! npm run quality:check; then
+            node scripts/item-quarantine.mjs "$BASE"
+            node scripts/korean-reserve.mjs
+            node scripts/dedupe-archives.mjs
+            npm run quality:check
+          fi
+          node scripts/history-coverage.mjs
 
       - name: Split (if needed) and check bookmark history before first commit
         run: node scripts/guard-bookmark-history-size.mjs --migrate

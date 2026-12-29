@@ -1,16 +1,11 @@
 {
-  "runId": "52446832054",
-  "runAt": "2026-12-29T04:16:43.738Z",
+  "runId": "52490992154",
+  "runAt": "2026-12-29T09:28:05.244Z",
   "removedByTab": {
-    "updates": 1,
+    "updates": 0,
     "korean-code": 0,
     "cinema": 0
   },
-  "removed": 1,
-  "examples": [
-    {
-      "removed": "updates@2026-12-28 https://nofilmschool.com/constructing-the-emmy-nominated-title-sequences-of-spider-noir-and-smoke",
-      "kept": "cinema@2026-08-19 https://nofilmschool.com/constructing-the-emmy-nominated-title-sequences-of-spider-noir-and-smoke"
-    }
-  ]
+  "removed": 0,
+  "examples": []
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T04:14:43.080Z",
+  "updatedAt": "2026-12-29T04:20:03.123Z",
   "reader": "한국 TVCF(광고 영상) 감독이자 브랜드 전략가 KJ",
   "taste_profile": {
     "summary": "완성된 영화 장면을 모으던 사람에서, 만드는 방법과 그 뒤의 논리를 모으는 사람으로 이동 중. '무엇이 좋은가'보다 '어떻게 만드는가'를 묻는다.",
@@ -39,8 +39,8 @@
   },
   "source_quality": {
     "No Film School": {
-      "seen": 631,
-      "kept": 364,
+      "seen": 630,
+      "kept": 363,
       "keepRate": 0.58,
       "avgSharpness": 5.6,
       "lastSeen": "2026-12-28T22:08:31.965Z",
@@ -63,11 +63,11 @@
       "status": "demoted"
     },
     "designboom": {
-      "seen": 290,
+      "seen": 291,
       "kept": 247,
       "keepRate": 0.85,
       "avgSharpness": 7,
-      "lastSeen": "2026-12-28T22:07:43.705Z",
+      "lastSeen": "2026-12-29T14:59:59.000Z",
       "status": "trusted"
     },
     "The Film Stage": {
@@ -4641,6 +4641,33 @@
   },
   "pipeline_health_log": [
     {
+      "at": "2026-12-29T04:16:59.643Z",
+      "agent": "signal",
+      "hypotheses": 4,
+      "clusters": 6,
+      "readings": 180,
+      "requests": 1
+    },
+    {
+      "at": "2026-12-29T04:16:51.964Z",
+      "agent": "deep-insight",
+      "daily": {
+        "candidates": 1,
+        "done": 1,
+        "failed": 0,
+        "fulltext": 1
+      },
+      "backfill": {
+        "candidates": 0,
+        "done": 0,
+        "failed": 0
+      },
+      "remaining": 0,
+      "requests": 1,
+      "failures": 0,
+      "lastError": null
+    },
+    {
       "at": "2026-12-28T22:10:41.227Z",
       "agent": "signal",
       "hypotheses": 4,
@@ -5827,33 +5854,6 @@
       "requests": 182,
       "failures": 9,
       "lastError": "all models failed: gemini-3.1-flash-lite 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 54.135363888s. | gemini-3.1-flash-lite 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
-    {
-      "at": "2026-12-09T14:46:05.361Z",
-      "agent": "signal",
-      "hypotheses": 3,
-      "clusters": 6,
-      "readings": 180,
-      "requests": 3
-    },
-    {
-      "at": "2026-12-09T14:45:29.033Z",
-      "agent": "deep-insight",
-      "daily": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0,
-        "fulltext": 0
-      },
-      "backfill": {
-        "candidates": 0,
-        "done": 0,
-        "failed": 0
-      },
-      "remaining": 0,
-      "requests": 0,
-      "failures": 0,
-      "lastError": null
     }
   ],
   "editorial_decisions": [
@@ -5883,8 +5883,8 @@
     "업데이트 게이트를 35점으로 낮춘 뒤 접히는 비율이 너무 높아지면(60%+) 45점으로 되돌릴 것."
   ],
   "last_deep_run": {
-    "at": "2026-12-28T22:10:33.744Z",
-    "read": 45,
-    "kept": 25
+    "at": "2026-12-29T04:16:51.964Z",
+    "read": 1,
+    "kept": 0
   }
 }
